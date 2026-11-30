@@ -37,6 +37,7 @@
     { "id": "non-overlapping-unidomination-thresholds", "group": "math" },
     { "id": "distance-hereditary-odd-chromatic", "group": "math" },
     { "id": "carousel-tournament-cyclic-hamilton", "group": "math" },
+    { "id": "unipolar-cover-complexity", "group": "math" },
 
     { "id": "#agents", "tag": true },
     { "id": "#neovim", "tag": true },
@@ -83,6 +84,7 @@
     ["av-3421-4312-cycle-type", "#math", "tag"],
     ["non-overlapping-unidomination-thresholds", "#math", "tag"],
     ["distance-hereditary-odd-chromatic", "#math", "tag"],
-    ["carousel-tournament-cyclic-hamilton", "#math", "tag"]
+    ["carousel-tournament-cyclic-hamilton", "#math", "tag"],
+    ["unipolar-cover-complexity", "#math", "tag"]
   ]
 }
