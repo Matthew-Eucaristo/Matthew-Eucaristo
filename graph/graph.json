@@ -39,6 +39,7 @@
     { "id": "carousel-tournament-cyclic-hamilton", "group": "math" },
     { "id": "unipolar-cover-complexity", "group": "math" },
     { "id": "bruhat-intervals-polytopal-lean4", "group": "math" },
+    { "id": "alon-tarsi-ohba-extremal-and-multigraph-gap", "group": "math" },
 
     { "id": "#agents", "tag": true },
     { "id": "#neovim", "tag": true },
@@ -87,6 +88,7 @@
     ["distance-hereditary-odd-chromatic", "#math", "tag"],
     ["carousel-tournament-cyclic-hamilton", "#math", "tag"],
     ["unipolar-cover-complexity", "#math", "tag"],
-    ["bruhat-intervals-polytopal-lean4", "#math", "tag"]
+    ["bruhat-intervals-polytopal-lean4", "#math", "tag"],
+    ["alon-tarsi-ohba-extremal-and-multigraph-gap", "#math", "tag"]
   ]
 }
