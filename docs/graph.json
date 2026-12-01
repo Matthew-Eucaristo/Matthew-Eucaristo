@@ -3,102 +3,102 @@
   {
    "id": "#agents",
    "tag": true,
-   "x": 295.5,
-   "y": 238.0
+   "x": 301.7,
+   "y": 197.6
   },
   {
    "id": "#games",
    "tag": true,
-   "x": 466.3,
-   "y": 103.1
+   "x": 379.3,
+   "y": 298.0
   },
   {
    "id": "#macos",
    "tag": true,
-   "x": 388.5,
-   "y": 319.3
+   "x": 409.3,
+   "y": 248.4
   },
   {
    "id": "#math",
    "tag": true,
-   "x": 583.0,
-   "y": 186.9
+   "x": 512.8,
+   "y": 259.2
   },
   {
    "id": "#neovim",
    "tag": true,
-   "x": 301.1,
-   "y": 126.3
+   "x": 222.6,
+   "y": 178.8
   },
   {
    "id": "#on-device",
    "tag": true,
-   "x": 464.9,
-   "y": 329.9
+   "x": 620.3,
+   "y": 274.2
   },
   {
    "id": "Flip10",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/Flip10",
    "desc": "",
-   "x": 461.7,
-   "y": 60
+   "x": 406.2,
+   "y": 263.8
   },
   {
    "id": "alon-tarsi-ohba-extremal-and-multigraph-gap",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/alon-tarsi-ohba-extremal-and-multigraph-gap",
    "desc": "Complete resolution of Questions 9.2 and 9.3 of Sikora (arXiv:2611.37757): exact extremal function F(n) and unbounded multigraph gap for the Alon-Tarsi Ohba number",
-   "x": 564.1,
-   "y": 307.2
+   "x": 551.3,
+   "y": 307.9
   },
   {
    "id": "av-3421-4312-cycle-type",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/av-3421-4312-cycle-type",
    "desc": "Analytical proof of Conjectures 8.3 and 8.5 from Mandrick-Tenner-Vatter (arXiv:2611.33575): cycle type is a graph invariant for Av(3421, 4312).",
-   "x": 600.6,
-   "y": 265.5
+   "x": 526.2,
+   "y": 78.4
   },
   {
    "id": "bipartite-even-q-kernels",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/bipartite-even-q-kernels",
    "desc": "Linear-excess counterexamples for even q-kernels in strongly connected oriented bipartite digraphs (resolving the even-q open question of Penev, Stein, and Trujillo-Negrete, arXiv:2608.00825)",
-   "x": 574.5,
-   "y": 85.9
+   "x": 549.0,
+   "y": 212.4
   },
   {
    "id": "blockies",
    "group": "misc",
    "url": "https://github.com/Matthew-Eucaristo/blockies",
    "desc": "Live boards that AI agents write and people watch: a tiny script, a deterministic kernel, and three views of one run",
-   "x": 260.2,
-   "y": 267.1
+   "x": 279.9,
+   "y": 260.0
   },
   {
    "id": "bruhat-intervals-polytopal-lean4",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4",
    "desc": "Complete Lean 4 formalization of Theorem 1.1 of Gao & Gui (arXiv:2610.17798): Lattice Bruhat Intervals are Polytopal",
-   "x": 643.0,
-   "y": 105.6
+   "x": 541.7,
+   "y": 252.9
   },
   {
    "id": "carousel-tournament-cyclic-hamilton",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/carousel-tournament-cyclic-hamilton",
    "desc": "Complete prime-power obstruction and semiprime classification for cyclic Hamilton cycle decompositions of carousel tournaments (Problem 1.2 of arXiv:2610.07102)",
-   "x": 516.2,
-   "y": 204.1
+   "x": 473.9,
+   "y": 160.9
   },
   {
    "id": "crypto-cycle-signals",
    "group": "misc",
    "url": "https://github.com/Matthew-Eucaristo/crypto-cycle-signals",
    "desc": "Crypto futures indicator (Pine v6): BTC 4-year-cycle anchored, two measured signal engines (trend pullback + capitulation fade), limit-order entries. 87% WR backtested on 68 perps × 6y, sniper, not scalper.",
-   "x": 237.0,
-   "y": 206.1
+   "x": 224.1,
+   "y": 289.9
   },
   {
    "id": "decruft",
@@ -106,55 +106,55 @@
    "note": "one TUI over the cleaners",
    "url": "https://github.com/Matthew-Eucaristo/decruft",
    "desc": "See everything your developer machine has accumulated, and reclaim it the official way.",
-   "x": 371.2,
-   "y": 187.7
+   "x": 339.0,
+   "y": 76.6
   },
   {
    "id": "directed-weak-coloring-numbers",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/directed-weak-coloring-numbers",
    "desc": "Disproof of the weak directed coloring number parts of Problems 3.5 & 3.6 and resolution of k=1 in Li-Nesetril-Yang (arXiv:2611.33681)",
-   "x": 532.4,
-   "y": 216.8
+   "x": 482.5,
+   "y": 167.0
   },
   {
    "id": "distance-hereditary-odd-chromatic",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/distance-hereditary-odd-chromatic",
    "desc": "Exact sharp bound chi_o(G) <= 3*omega(G) for distance-hereditary graphs (arXiv:2611.29332)",
-   "x": 558.7,
-   "y": 319.9
+   "x": 463.5,
+   "y": 285.8
   },
   {
    "id": "fell",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/fell",
    "desc": "Find and safely clean up git worktrees left behind by AI coding agents (TUI): evidence first, Trash + rescue bundle, never breaks the agent's own lifecycle",
-   "x": 327.9,
-   "y": 188.6
+   "x": 298.9,
+   "y": 152.8
   },
   {
    "id": "flow-reconfiguration-zk-to-k",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/flow-reconfiguration-zk-to-k",
    "desc": "Affirmative resolution of Problem 2.6 of Esperet et al. (arXiv:2512.17342) for k <= 5 via Hoffman's circulation theorem and sharpness of single-step lifting at k >= 6",
-   "x": 619.2,
-   "y": 131.5
+   "x": 485.2,
+   "y": 60
   },
   {
    "id": "flutterkill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/flutterkill",
    "desc": "npkill for Flutter: reclaim disk space from Flutter/Dart build artifacts and global caches (TUI)",
-   "x": 386.6,
-   "y": 150.9
+   "x": 404.9,
+   "y": 80.5
   },
   {
    "id": "fotoin",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/fotoin",
    "desc": "Foto dia persis seperti referensinya: kamera pemandu pose gratis, open source, tanpa iklan (Expo / React Native)",
-   "x": 524.7,
+   "x": 595.7,
    "y": 348
   },
   {
@@ -162,8 +162,8 @@
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/homebrew-tap",
    "desc": "",
-   "x": 386.7,
-   "y": 255.8
+   "x": 357.9,
+   "y": 137.1
   },
   {
    "id": "jupynvim",
@@ -172,136 +172,144 @@
    "note": "upstream PRs",
    "url": "https://github.com/sheng-tse/jupynvim",
    "desc": "Jupyter notebooks in Neovim, plus a full remote workspace over SSH that edits any file and runs kernels on a remote machine or cluster as if local. Kitty graphics, Rust backend.",
-   "x": 335.7,
-   "y": 97.6
+   "x": 236.8,
+   "y": 138.9
   },
   {
    "id": "lately",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/lately",
    "desc": "What just happened on my Mac? A classified timeline from the unified log, crash reports and persistence items (TUI). No root, no daemon, no AI.",
-   "x": 395.4,
-   "y": 290.0
+   "x": 424.3,
+   "y": 127.7
   },
   {
    "id": "mob-run",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/mob-run",
    "desc": "The game from those fake mobile ads — for real. 3D crowd-runner × multiplier-gates shooter in Three.js.",
-   "x": 496.7,
-   "y": 173.9
+   "x": 320.2,
+   "y": 291.6
   },
   {
    "id": "nodekill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/nodekill",
    "desc": "Reclaim the disk space Node.js leaves behind (TUI): node_modules, .next and framework caches, npm/pnpm/Yarn/Bun caches, npx, global packages and old Node versions; Trash first, official commands only",
-   "x": 430.1,
-   "y": 179.1
+   "x": 359.4,
+   "y": 60
   },
   {
    "id": "non-overlapping-unidomination-thresholds",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/non-overlapping-unidomination-thresholds",
    "desc": "Sharp complexity thresholds for non-overlapping uni-domination (resolving the open gap in Foucaud et al., arXiv:2611.21210)",
-   "x": 657.3,
-   "y": 284.9
+   "x": 501.8,
+   "y": 225.9
   },
   {
    "id": "plain-gallery",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/plain-gallery",
    "desc": "Fast, private, ad-free photo gallery for Android. No internet permission. Kotlin + Jetpack Compose + Material 3 Expressive.",
-   "x": 475.5,
-   "y": 278.0
+   "x": 682.8,
+   "y": 215.5
   },
   {
    "id": "quoridor-zero",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/quoridor-zero",
    "desc": "AlphaZero-style Quoridor AI trained on a laptop: C engine + exact solver, batched MCTS, MLX network, benchmarked against rule-based bots",
-   "x": 436.7,
-   "y": 114.1
+   "x": 359.5,
+   "y": 318.9
+  },
+  {
+   "id": "reversible-threshold-conversion-bounds",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/reversible-threshold-conversion-bounds",
+   "desc": "Universal Lyapunov lower bound and tree characterizations for minimum conversion sets of f-reversible processes (arXiv:2611.37577)",
+   "x": 480.4,
+   "y": 193.9
   },
   {
    "id": "rl-2048",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/rl-2048",
    "desc": "A 2048 agent that learns by self-play on a laptop in 20 minutes: n-tuple TD learning + expectimax, in Go",
-   "x": 516.2,
-   "y": 60
+   "x": 457.3,
+   "y": 330.8
   },
   {
    "id": "rustkill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/rustkill",
    "desc": "Reclaim the disk space Rust leaves behind (TUI): target folders found by cargo's own tag, Cargo registry and git caches, sccache, cargo install tools, rustup toolchains and rust-docs; Trash first, rustup and cargo's own commands only",
-   "x": 361.7,
-   "y": 221.5
+   "x": 353.7,
+   "y": 102.0
   },
   {
    "id": "s1",
    "group": "s1",
    "url": "https://github.com/Matthew-Eucaristo/s1",
    "desc": "Voice-first macOS agent — drive your whole Mac by voice: sees the screen via Accessibility, acts via clicks/typing, verifies every step. Fast local System 1 + pluggable System 2 LLM. Beta.",
-   "x": 333.5,
-   "y": 272.8
+   "x": 341.4,
+   "y": 193.0
   },
   {
    "id": "s1-landingpage",
    "group": "s1",
    "url": "https://github.com/Matthew-Eucaristo/s1-landingpage",
    "desc": "Landing page for S1",
-   "x": 316.3,
-   "y": 309.4
+   "x": 316.6,
+   "y": 228.7
   },
   {
    "id": "solitaire-rl",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/solitaire-rl",
    "desc": "Trying to make RL in Solitare with help of Devin Cloud (since it's still free)",
-   "x": 469.5,
-   "y": 146.1
+   "x": 433.9,
+   "y": 348
   },
   {
    "id": "spoor.nvim",
    "group": "nvim",
    "url": "https://github.com/Matthew-Eucaristo/spoor.nvim",
    "desc": "Follow the trail through a codebase in LazyVim: live call bow-tie, trace mode with notes, and what your agent changed. No AI, no index.",
-   "x": 288.1,
-   "y": 155.7
+   "x": 231.3,
+   "y": 212.7
   },
   {
    "id": "strong-2kernel-split-digraphs",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/strong-2kernel-split-digraphs",
    "desc": "Disproof and exact verifier for the strong 2-kernel half-bound open question in split digraphs (Nguyen, Scott, Seymour, EJC 2026)",
-   "x": 558.5,
-   "y": 246.0
+   "x": 574.1,
+   "y": 103.7
   },
   {
    "id": "tunewell",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/tunewell",
    "desc": "Free, open-source instrument tuner in the browser. Accurate on guitar, bass, strings and piano. No ads, no install.",
-   "x": 435.3,
-   "y": 348
+   "x": 638.5,
+   "y": 181.4
   },
   {
    "id": "unipolar-cover-complexity",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/unipolar-cover-complexity",
    "desc": "NP-completeness of c_UNIP <= 2 and bipartite c_UNIP, plus improved chromatic bounds (arXiv:2611.35722 Questions 2 & 3)",
-   "x": 642.0,
-   "y": 163.5
+   "x": 542.5,
+   "y": 135.7
   },
   {
    "id": "wings-of-steel",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/wings-of-steel",
    "desc": "odm-gear titan action in the browser: lead an ai squadron, cover the engineers, seal the gate. three.js + vite.",
-   "x": 416.2,
-   "y": 82.8
+   "x": 341.1,
+   "y": 348
   }
  ],
  "edges": [
@@ -438,6 +446,11 @@
   [
    "quoridor-zero",
    "#games",
+   "tag"
+  ],
+  [
+   "reversible-threshold-conversion-bounds",
+   "#math",
    "tag"
   ],
   [
