@@ -37,7 +37,7 @@ curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/graph-light.svg">
-  <img alt="graph of public projects: fell, flutterkill, nodekill and rustkill ship through homebrew-tap and feed decruft, one tui over all of them; lately sits beside them as a go tool for macos; s1 has its landing page and cask; spoor.nvim and jupynvim are neovim plugins; the games form their own cluster; fotoin and plain gallery are on-device phone apps and tunewell an on-device tuner in the browser; twelve graph theory, combinatorics and lean 4 proof repos form the math cluster" src="assets/graph-dark.svg" width="100%">
+  <img alt="graph of public projects: fell, flutterkill, nodekill and rustkill ship through homebrew-tap and feed decruft, one tui over all of them; lately sits beside them as a go tool for macos; s1 has its landing page and cask; spoor.nvim and jupynvim are neovim plugins; the games form their own cluster; fotoin and plain gallery are on-device phone apps and tunewell an on-device tuner in the browser; thirteen graph theory, combinatorics and lean 4 proof repos form the math cluster" src="assets/graph-dark.svg" width="100%">
 </picture>
 
 <sub>drawn by <a href="graph/build.py"><code>graph/build.py</code></a> on every change and once a week. it only draws repos the github api reports as public. <a href="https://matthew-eucaristo.github.io/Matthew-Eucaristo/">interactive version →</a></sub>
@@ -47,11 +47,12 @@ curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/
 analytical proofs, exact verifiers and lean 4 formalizations for open problems in graph theory and combinatorics from recent arxiv papers.
 
 <details>
-<summary>12 published results (latex proof + independent verifier or lean 4 formalization)</summary>
+<summary>13 published results (latex proof + independent verifier or lean 4 formalization)</summary>
 <br>
 
 | repo | problem settled | source |
 | :-- | :-- | :-- |
+| [**perfect-code-edge-repair-bounds**](https://github.com/Matthew-Eucaristo/perfect-code-edge-repair-bounds) | universal repair bound `r(Γ, C; e) ≤ ⌈(2n−1)/3⌉` giving exact `M(n) = ⌈(2n−1)/3⌉` for all `n ≥ 2` + equality tree rigidity (problem 1), linear unbounded spread `σ_R(Γ_t) = 2t` with `R_min = 2` (problem 2), and non-repairable `d`-regular graphs for all `d ≥ 3` (problem 4) | [arxiv:2611.41121](https://arxiv.org/abs/2611.41121) |
 | [**reversible-threshold-conversion-bounds**](https://github.com/Matthew-Eucaristo/reversible-threshold-conversion-bounds) | universal lyapunov lower bound `∑_{v ∈ S} min(f(v), deg(v)+1) ≥ n` for all graphs (`r_f(G) ≥ max(⌈n/2⌉, |f^{-1}(1)|)` for `f ∈ {1,2}`), exact `r_f(T) = n` tree characterization + `O(n)` 5-state tree dp, and star obstruction `min r_f(S_n) = n − 2` (section 6 open question) | [arxiv:2611.37577](https://arxiv.org/abs/2611.37577) |
 | [**alon-tarsi-ohba-extremal-and-multigraph-gap**](https://github.com/Matthew-Eucaristo/alon-tarsi-ohba-extremal-and-multigraph-gap) | exact extremal function `F(n) = f(K_{⌈n/2⌉, ⌊n/2⌋})` with full classification of all extremal graphs for `n ≥ 5` (question 9.3), and disproof of bounded multigraph gap via `t·K_{2,3}` and `(t·K_{2,3}) ∨ K_{χ-2}` (question 9.2) | [arxiv:2611.37757](https://arxiv.org/abs/2611.37757) |
 | [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) | complete kernel-verified lean 4 formalization of theorem 1.1: every lattice bruhat interval in a coxeter system is isomorphic to the face lattice of a convex polytope (`0 sorry`, standard axioms) | [arxiv:2610.17798](https://arxiv.org/abs/2610.17798) |

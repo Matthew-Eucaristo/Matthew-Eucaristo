@@ -41,6 +41,7 @@
     { "id": "bruhat-intervals-polytopal-lean4", "group": "math" },
     { "id": "alon-tarsi-ohba-extremal-and-multigraph-gap", "group": "math" },
     { "id": "reversible-threshold-conversion-bounds", "group": "math" },
+    { "id": "perfect-code-edge-repair-bounds", "group": "math" },
 
     { "id": "#agents", "tag": true },
     { "id": "#neovim", "tag": true },
@@ -91,6 +92,7 @@
     ["unipolar-cover-complexity", "#math", "tag"],
     ["bruhat-intervals-polytopal-lean4", "#math", "tag"],
     ["alon-tarsi-ohba-extremal-and-multigraph-gap", "#math", "tag"],
-    ["reversible-threshold-conversion-bounds", "#math", "tag"]
+    ["reversible-threshold-conversion-bounds", "#math", "tag"],
+    ["perfect-code-edge-repair-bounds", "#math", "tag"]
   ]
 }
