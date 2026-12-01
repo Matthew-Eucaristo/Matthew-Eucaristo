@@ -42,6 +42,11 @@
     { "id": "alon-tarsi-ohba-extremal-and-multigraph-gap", "group": "math" },
     { "id": "reversible-threshold-conversion-bounds", "group": "math" },
     { "id": "perfect-code-edge-repair-bounds", "group": "math" },
+    { "id": "double-star-abelian-cayley-hosts", "group": "math" },
+    { "id": "good-vertex-edge-ideal-regularity", "group": "math" },
+    { "id": "universal-efx-draft-classification", "group": "math" },
+    { "id": "degree-forcing-abelian-cayley-hosts", "group": "math" },
+    { "id": "unicyclic-sqrt-spectral-radius-degrees", "group": "math" },
 
     { "id": "#agents", "tag": true },
     { "id": "#neovim", "tag": true },
@@ -93,6 +98,11 @@
     ["bruhat-intervals-polytopal-lean4", "#math", "tag"],
     ["alon-tarsi-ohba-extremal-and-multigraph-gap", "#math", "tag"],
     ["reversible-threshold-conversion-bounds", "#math", "tag"],
-    ["perfect-code-edge-repair-bounds", "#math", "tag"]
+    ["perfect-code-edge-repair-bounds", "#math", "tag"],
+    ["double-star-abelian-cayley-hosts", "#math", "tag"],
+    ["good-vertex-edge-ideal-regularity", "#math", "tag"],
+    ["universal-efx-draft-classification", "#math", "tag"],
+    ["degree-forcing-abelian-cayley-hosts", "#math", "tag"],
+    ["unicyclic-sqrt-spectral-radius-degrees", "#math", "tag"]
   ]
 }

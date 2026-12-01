@@ -37,7 +37,7 @@ curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/graph-light.svg">
-  <img alt="graph of public projects: fell, flutterkill, nodekill and rustkill ship through homebrew-tap and feed decruft, one tui over all of them; lately sits beside them as a go tool for macos; s1 has its landing page and cask; spoor.nvim and jupynvim are neovim plugins; the games form their own cluster; fotoin and plain gallery are on-device phone apps and tunewell an on-device tuner in the browser; thirteen graph theory, combinatorics and lean 4 proof repos form the math cluster" src="assets/graph-dark.svg" width="100%">
+  <img alt="graph of public projects: fell, flutterkill, nodekill and rustkill ship through homebrew-tap and feed decruft, one tui over all of them; lately sits beside them as a go tool for macos; s1 has its landing page and cask; spoor.nvim and jupynvim are neovim plugins; the games form their own cluster; fotoin and plain gallery are on-device phone apps and tunewell an on-device tuner in the browser; eighteen graph theory, combinatorics and lean 4 proof repos form the math cluster" src="assets/graph-dark.svg" width="100%">
 </picture>
 
 <sub>drawn by <a href="graph/build.py"><code>graph/build.py</code></a> on every change and once a week. it only draws repos the github api reports as public. <a href="https://matthew-eucaristo.github.io/Matthew-Eucaristo/">interactive version →</a></sub>
@@ -47,11 +47,16 @@ curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/
 analytical proofs, exact verifiers and lean 4 formalizations for open problems in graph theory and combinatorics from recent arxiv papers.
 
 <details>
-<summary>13 published results (latex proof + independent verifier or lean 4 formalization)</summary>
+<summary>18 published results (latex proof + independent verifier or lean 4 formalization)</summary>
 <br>
 
 | repo | problem settled | source |
 | :-- | :-- | :-- |
+| [**unicyclic-sqrt-spectral-radius-degrees**](https://github.com/Matthew-Eucaristo/unicyclic-sqrt-spectral-radius-degrees) | sharp universal unicyclic bound `ρ(G) < 2√(r−1)` tightening `r` to `⌊k/4⌋+2 ≤ r ≤ k−1`, explicit realizations for all `⌈(k+1)/2⌉ ≤ r ≤ k−1` and complete classification for `k ∈ {5,6,7,8}` (problem 2) | [arxiv:2611.28588](https://arxiv.org/abs/2611.28588) |
+| [**degree-forcing-abelian-cayley-hosts**](https://github.com/Matthew-Eucaristo/degree-forcing-abelian-cayley-hosts) | `K_{d+1}−e` vertex-transitivity obstruction for all `d ≥ 3`, unbounded gap `d − Δ(F) → ∞` via `k`-regular `C_4`-free graphs, and strong degree-forcing families `K_1+(K_d−M)` and `K_1+comp(P_d)` for all `d ≥ 4` (problem 3) | [arxiv:2611.38617](https://arxiv.org/abs/2611.38617) |
+| [**universal-efx-draft-classification**](https://github.com/Matthew-Eucaristo/universal-efx-draft-classification) | complete classification of all universal efx picking words of lengths `2n` (`n!·2^{n−1}` words) and `2n−1` (`n!` words) on `K_n` for all `n ≥ 3` (conjecture 1 / problem 2) | [arxiv:2611.41596](https://arxiv.org/abs/2611.41596) |
+| [**good-vertex-edge-ideal-regularity**](https://github.com/Matthew-Eucaristo/good-vertex-edge-ideal-regularity) | exact bad-vertex reduction `reg(I(G)) = max(2, reg(I(G[B])))` with full connected spectrum `{2, …, ⌊t/2⌋+1}` for `t ≥ 4`, and `0`-bad-vertex ideals `I_d` with `reg(I_d) = d+1 > d` for every degree `d ≥ 3` (question 3) | [arxiv:2611.40114](https://arxiv.org/abs/2611.40114) |
+| [**double-star-abelian-cayley-hosts**](https://github.com/Matthew-Eucaristo/double-star-abelian-cayley-hosts) | 5-line proof of `L_*(a,b) = η(D_{a,b}) = U(a,b)` for all `a,b ≥ 1`, `O(√(a+b))` evaluation algorithm, and unbounded envelope gap `f(a,b) − η(D_{a,b}) → ∞` (problem 1) | [arxiv:2611.38607](https://arxiv.org/abs/2611.38607) |
 | [**perfect-code-edge-repair-bounds**](https://github.com/Matthew-Eucaristo/perfect-code-edge-repair-bounds) | universal repair bound `r(Γ, C; e) ≤ ⌈(2n−1)/3⌉` giving exact `M(n) = ⌈(2n−1)/3⌉` for all `n ≥ 2` + equality tree rigidity (problem 1), linear unbounded spread `σ_R(Γ_t) = 2t` with `R_min = 2` (problem 2), and non-repairable `d`-regular graphs for all `d ≥ 3` (problem 4) | [arxiv:2611.41121](https://arxiv.org/abs/2611.41121) |
 | [**reversible-threshold-conversion-bounds**](https://github.com/Matthew-Eucaristo/reversible-threshold-conversion-bounds) | universal lyapunov lower bound `∑_{v ∈ S} min(f(v), deg(v)+1) ≥ n` for all graphs (`r_f(G) ≥ max(⌈n/2⌉, |f^{-1}(1)|)` for `f ∈ {1,2}`), exact `r_f(T) = n` tree characterization + `O(n)` 5-state tree dp, and star obstruction `min r_f(S_n) = n − 2` (section 6 open question) | [arxiv:2611.37577](https://arxiv.org/abs/2611.37577) |
 | [**alon-tarsi-ohba-extremal-and-multigraph-gap**](https://github.com/Matthew-Eucaristo/alon-tarsi-ohba-extremal-and-multigraph-gap) | exact extremal function `F(n) = f(K_{⌈n/2⌉, ⌊n/2⌋})` with full classification of all extremal graphs for `n ≥ 5` (question 9.3), and disproof of bounded multigraph gap via `t·K_{2,3}` and `(t·K_{2,3}) ∨ K_{χ-2}` (question 9.2) | [arxiv:2611.37757](https://arxiv.org/abs/2611.37757) |
