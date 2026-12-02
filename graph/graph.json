@@ -47,6 +47,16 @@
     { "id": "universal-efx-draft-classification", "group": "math" },
     { "id": "degree-forcing-abelian-cayley-hosts", "group": "math" },
     { "id": "unicyclic-sqrt-spectral-radius-degrees", "group": "math" },
+    { "id": "ornamentation-lattice-min-chains", "group": "math" },
+    { "id": "one-joined-path-trees-classification", "group": "math" },
+    { "id": "connected-cayley-density-abelian", "group": "math" },
+    { "id": "chromatic-real-logconcavity-classes", "group": "math" },
+    { "id": "oriented-weak-coloring-gap", "group": "math" },
+    { "id": "esi-set-interval-graphs-poly", "group": "math" },
+    { "id": "pyranim-isomorphism-collision-limit", "group": "math" },
+    { "id": "almost-symmetric-symmetrization-image", "group": "math" },
+    { "id": "constant-sum-gap-partitions-union", "group": "math" },
+    { "id": "inherent-two-rooted-leaf-deletion-disproof", "group": "math" },
 
     { "id": "#agents", "tag": true },
     { "id": "#neovim", "tag": true },
@@ -103,6 +113,16 @@
     ["good-vertex-edge-ideal-regularity", "#math", "tag"],
     ["universal-efx-draft-classification", "#math", "tag"],
     ["degree-forcing-abelian-cayley-hosts", "#math", "tag"],
-    ["unicyclic-sqrt-spectral-radius-degrees", "#math", "tag"]
+    ["unicyclic-sqrt-spectral-radius-degrees", "#math", "tag"],
+    ["ornamentation-lattice-min-chains", "#math", "tag"],
+    ["one-joined-path-trees-classification", "#math", "tag"],
+    ["connected-cayley-density-abelian", "#math", "tag"],
+    ["chromatic-real-logconcavity-classes", "#math", "tag"],
+    ["oriented-weak-coloring-gap", "#math", "tag"],
+    ["esi-set-interval-graphs-poly", "#math", "tag"],
+    ["pyranim-isomorphism-collision-limit", "#math", "tag"],
+    ["almost-symmetric-symmetrization-image", "#math", "tag"],
+    ["constant-sum-gap-partitions-union", "#math", "tag"],
+    ["inherent-two-rooted-leaf-deletion-disproof", "#math", "tag"]
   ]
 }
