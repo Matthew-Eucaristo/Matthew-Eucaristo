@@ -3,102 +3,134 @@
   {
    "id": "#agents",
    "tag": true,
-   "x": 404.4,
-   "y": 208.3
+   "x": 496.0,
+   "y": 127.6
   },
   {
    "id": "#games",
    "tag": true,
-   "x": 302.4,
-   "y": 319.2
+   "x": 527.8,
+   "y": 321.5
   },
   {
    "id": "#macos",
    "tag": true,
-   "x": 323.4,
-   "y": 203.7
+   "x": 578.5,
+   "y": 128.0
   },
   {
    "id": "#math",
    "tag": true,
-   "x": 531.9,
-   "y": 216.1
+   "x": 333.2,
+   "y": 213.2
   },
   {
    "id": "#neovim",
    "tag": true,
-   "x": 426.3,
-   "y": 341.8
+   "x": 446.9,
+   "y": 60
   },
   {
    "id": "#on-device",
    "tag": true,
-   "x": 238.0,
-   "y": 172.0
+   "x": 627.4,
+   "y": 216.0
   },
   {
    "id": "Flip10",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/Flip10",
    "desc": "",
-   "x": 351.2,
-   "y": 324.1
+   "x": 541.0,
+   "y": 298.2
+  },
+  {
+   "id": "almost-symmetric-symmetrization-image",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/almost-symmetric-symmetrization-image",
+   "desc": "Non-surjectivity, forbidden element 1, and multiplicity-2 fiber classification for symmetrization of almost symmetric numerical semigroups (arXiv:2611.14268)",
+   "x": 406.6,
+   "y": 108.9
   },
   {
    "id": "alon-tarsi-ohba-extremal-and-multigraph-gap",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/alon-tarsi-ohba-extremal-and-multigraph-gap",
    "desc": "Complete resolution of Questions 9.2 and 9.3 of Sikora (arXiv:2611.37757): exact extremal function F(n) and unbounded multigraph gap for the Alon-Tarsi Ohba number",
-   "x": 603.3,
-   "y": 348
+   "x": 245.2,
+   "y": 129.5
   },
   {
    "id": "av-3421-4312-cycle-type",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/av-3421-4312-cycle-type",
    "desc": "Analytical proof of Conjectures 8.3 and 8.5 from Mandrick-Tenner-Vatter (arXiv:2611.33575): cycle type is a graph invariant for Av(3421, 4312).",
-   "x": 511.7,
-   "y": 89.5
+   "x": 363.1,
+   "y": 348
   },
   {
    "id": "bipartite-even-q-kernels",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/bipartite-even-q-kernels",
    "desc": "Linear-excess counterexamples for even q-kernels in strongly connected oriented bipartite digraphs (resolving the even-q open question of Penev, Stein, and Trujillo-Negrete, arXiv:2608.00825)",
-   "x": 522.9,
-   "y": 216.2
+   "x": 380.5,
+   "y": 135.5
   },
   {
    "id": "blockies",
    "group": "misc",
    "url": "https://github.com/Matthew-Eucaristo/blockies",
    "desc": "Live boards that AI agents write and people watch: a tiny script, a deterministic kernel, and three views of one run",
-   "x": 410.9,
-   "y": 223.9
+   "x": 506.0,
+   "y": 60
   },
   {
    "id": "bruhat-intervals-polytopal-lean4",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4",
    "desc": "Complete Lean 4 formalization of Theorem 1.1 of Gao & Gui (arXiv:2610.17798): Lattice Bruhat Intervals are Polytopal",
-   "x": 511.4,
-   "y": 253.6
+   "x": 355.7,
+   "y": 273.4
   },
   {
    "id": "carousel-tournament-cyclic-hamilton",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/carousel-tournament-cyclic-hamilton",
    "desc": "Complete prime-power obstruction and semiprime classification for cyclic Hamilton cycle decompositions of carousel tournaments (Problem 1.2 of arXiv:2610.07102)",
-   "x": 481.0,
-   "y": 122.5
+   "x": 240.3,
+   "y": 83.2
+  },
+  {
+   "id": "chromatic-real-logconcavity-classes",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/chromatic-real-logconcavity-classes",
+   "desc": "Exact cycle dichotomy and non-chordal closure/obstruction theorems for real log-concavity of chromatic polynomials (arXiv:2611.32465)",
+   "x": 272.5,
+   "y": 265.9
+  },
+  {
+   "id": "connected-cayley-density-abelian",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/connected-cayley-density-abelian",
+   "desc": "Closed formula for connected Cayley intersection density of abelian groups (C_{p^u} x C_{p^v}) x C_{q^a} (arXiv:2611.26732)",
+   "x": 357.9,
+   "y": 348
+  },
+  {
+   "id": "constant-sum-gap-partitions-union",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/constant-sum-gap-partitions-union",
+   "desc": "Bivariate generating function, exact union over all C, and relaxed-center formula for constant-sum gap partitions (arXiv:2611.06417)",
+   "x": 267.4,
+   "y": 207.2
   },
   {
    "id": "crypto-cycle-signals",
    "group": "misc",
    "url": "https://github.com/Matthew-Eucaristo/crypto-cycle-signals",
    "desc": "Crypto futures indicator (Pine v6): BTC 4-year-cycle anchored, two measured signal engines (trend pullback + capitulation fade), limit-order entries. 87% WR backtested on 68 perps × 6y, sniper, not scalper.",
-   "x": 675.1,
-   "y": 211.0
+   "x": 620.6,
+   "y": 322.2
   },
   {
    "id": "decruft",
@@ -106,88 +138,104 @@
    "note": "one TUI over the cleaners",
    "url": "https://github.com/Matthew-Eucaristo/decruft",
    "desc": "See everything your developer machine has accumulated, and reclaim it the official way.",
-   "x": 376.1,
-   "y": 140.9
+   "x": 553.9,
+   "y": 224.9
   },
   {
    "id": "degree-forcing-abelian-cayley-hosts",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/degree-forcing-abelian-cayley-hosts",
    "desc": "Nontrivially and strongly degree-forcing graphs for abelian Cayley hosts (arXiv:2611.38617 Problem 3)",
-   "x": 553.3,
-   "y": 198.8
+   "x": 333.7,
+   "y": 135.2
   },
   {
    "id": "directed-weak-coloring-numbers",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/directed-weak-coloring-numbers",
    "desc": "Disproof of the weak directed coloring number parts of Problems 3.5 & 3.6 and resolution of k=1 in Li-Nesetril-Yang (arXiv:2611.33681)",
-   "x": 483.3,
-   "y": 94.4
+   "x": 368.0,
+   "y": 274.7
   },
   {
    "id": "distance-hereditary-odd-chromatic",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/distance-hereditary-odd-chromatic",
    "desc": "Exact sharp bound chi_o(G) <= 3*omega(G) for distance-hereditary graphs (arXiv:2611.29332)",
-   "x": 493.2,
-   "y": 264.2
+   "x": 330.1,
+   "y": 210.6
   },
   {
    "id": "double-star-abelian-cayley-hosts",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/double-star-abelian-cayley-hosts",
    "desc": "Exact abelian Cayley host orders of double stars: proof of Problem 1 of arXiv:2611.38607",
-   "x": 601.8,
-   "y": 237.9
+   "x": 249.1,
+   "y": 68.4
+  },
+  {
+   "id": "esi-set-interval-graphs-poly",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/esi-set-interval-graphs-poly",
+   "desc": "Exact O(n^4)-time, O(n^3)-space dynamic programming algorithm for maximum ESI-set on arbitrary interval graphs (arXiv:2611.28073)",
+   "x": 295.5,
+   "y": 261.3
   },
   {
    "id": "fell",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/fell",
    "desc": "Find and safely clean up git worktrees left behind by AI coding agents (TUI): evidence first, Trash + rescue bundle, never breaks the agent's own lifecycle",
-   "x": 418.6,
-   "y": 181.1
+   "x": 508.8,
+   "y": 242.8
   },
   {
    "id": "flow-reconfiguration-zk-to-k",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/flow-reconfiguration-zk-to-k",
    "desc": "Affirmative resolution of Problem 2.6 of Esperet et al. (arXiv:2512.17342) for k <= 5 via Hoffman's circulation theorem and sharpness of single-step lifting at k >= 6",
-   "x": 483.8,
-   "y": 276.7
+   "x": 300.1,
+   "y": 85.5
   },
   {
    "id": "flutterkill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/flutterkill",
    "desc": "npkill for Flutter: reclaim disk space from Flutter/Dart build artifacts and global caches (TUI)",
-   "x": 435.1,
-   "y": 60
+   "x": 582.2,
+   "y": 258.7
   },
   {
    "id": "fotoin",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/fotoin",
    "desc": "Foto dia persis seperti referensinya: kamera pemandu pose gratis, open source, tanpa iklan (Expo / React Native)",
-   "x": 269.2,
-   "y": 111.1
+   "x": 633.3,
+   "y": 186.3
   },
   {
    "id": "good-vertex-edge-ideal-regularity",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/good-vertex-edge-ideal-regularity",
    "desc": "Regularity bounds for >=4 bad vertices and degree >=3 obstruction for arXiv:2611.40114 Question 3",
-   "x": 555.1,
-   "y": 130.2
+   "x": 345.1,
+   "y": 141.9
   },
   {
    "id": "homebrew-tap",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/homebrew-tap",
    "desc": "",
-   "x": 352.8,
-   "y": 177.3
+   "x": 515.1,
+   "y": 153.5
+  },
+  {
+   "id": "inherent-two-rooted-leaf-deletion-disproof",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/inherent-two-rooted-leaf-deletion-disproof",
+   "desc": "Infinite family of counterexamples disproving the leaf-root edge deletion conjecture for non-induced inherent graphs (arXiv:2611.06636)",
+   "x": 363.3,
+   "y": 348
   },
   {
    "id": "jupynvim",
@@ -196,174 +244,211 @@
    "note": "upstream PRs",
    "url": "https://github.com/sheng-tse/jupynvim",
    "desc": "Jupyter notebooks in Neovim, plus a full remote workspace over SSH that edits any file and runs kernels on a remote machine or cluster as if local. Kitty graphics, Rust backend.",
-   "x": 411.9,
-   "y": 348
+   "x": 391.3,
+   "y": 60
   },
   {
    "id": "lately",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/lately",
    "desc": "What just happened on my Mac? A classified timeline from the unified log, crash reports and persistence items (TUI). No root, no daemon, no AI.",
-   "x": 326.2,
-   "y": 117.7
+   "x": 580.7,
+   "y": 157.9
   },
   {
    "id": "mob-run",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/mob-run",
    "desc": "The game from those fake mobile ads — for real. 3D crowd-runner × multiplier-gates shooter in Three.js.",
-   "x": 301.3,
-   "y": 348
+   "x": 516.6,
+   "y": 270.6
   },
   {
    "id": "nodekill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/nodekill",
    "desc": "Reclaim the disk space Node.js leaves behind (TUI): node_modules, .next and framework caches, npm/pnpm/Yarn/Bun caches, npx, global packages and old Node versions; Trash first, official commands only",
-   "x": 332.1,
-   "y": 80.4
+   "x": 502.6,
+   "y": 182.8
   },
   {
    "id": "non-overlapping-unidomination-thresholds",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/non-overlapping-unidomination-thresholds",
    "desc": "Sharp complexity thresholds for non-overlapping uni-domination (resolving the open gap in Foucaud et al., arXiv:2611.21210)",
-   "x": 606.2,
-   "y": 185.1
+   "x": 244.5,
+   "y": 200.0
+  },
+  {
+   "id": "one-joined-path-trees-classification",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/one-joined-path-trees-classification",
+   "desc": "Complete structural characterization of trees formed by 1-joining labeled paths (arXiv:2611.34794)",
+   "x": 352.6,
+   "y": 283.4
+  },
+  {
+   "id": "oriented-weak-coloring-gap",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/oriented-weak-coloring-gap",
+   "desc": "Unbounded gap for oriented weak coloring numbers and full k=1 resolution for arXiv:2611.33681",
+   "x": 327.1,
+   "y": 116.6
+  },
+  {
+   "id": "ornamentation-lattice-min-chains",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/ornamentation-lattice-min-chains",
+   "desc": "Analytic resolution of the minimum part of Question 3 (q:extremal-ML) on maximum-length chains in ornamentation lattices (arXiv:2611.39188)",
+   "x": 358.5,
+   "y": 210.8
   },
   {
    "id": "perfect-code-edge-repair-bounds",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/perfect-code-edge-repair-bounds",
    "desc": "Exact M(n) = ceil((2n-1)/3), unbounded repair-cost spread, and non-repairable d-regular graphs for perfect codes (arXiv:2611.41121)",
-   "x": 558.7,
-   "y": 346.4
+   "x": 267.3,
+   "y": 241.8
   },
   {
    "id": "plain-gallery",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/plain-gallery",
    "desc": "Fast, private, ad-free photo gallery for Android. No internet permission. Kotlin + Jetpack Compose + Material 3 Expressive.",
-   "x": 257.4,
-   "y": 142.5
+   "x": 610.0,
+   "y": 290.6
+  },
+  {
+   "id": "pyranim-isomorphism-collision-limit",
+   "group": "math",
+   "url": "https://github.com/Matthew-Eucaristo/pyranim-isomorphism-collision-limit",
+   "desc": "Asymptotic resolution of the Pyranim isomorphism collision limit lim_{n->inf} Pr(X ~ Y)^{1/n} = 1 (arXiv:2611.16153)",
+   "x": 243.2,
+   "y": 60
   },
   {
    "id": "quoridor-zero",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/quoridor-zero",
    "desc": "AlphaZero-style Quoridor AI trained on a laptop: C engine + exact solver, batched MCTS, MLX network, benchmarked against rule-based bots",
-   "x": 235.3,
-   "y": 264.4
+   "x": 426.2,
+   "y": 185.8
   },
   {
    "id": "reversible-threshold-conversion-bounds",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/reversible-threshold-conversion-bounds",
    "desc": "Universal Lyapunov lower bound and tree characterizations for minimum conversion sets of f-reversible processes (arXiv:2611.37577)",
-   "x": 568.5,
-   "y": 112.4
+   "x": 318.5,
+   "y": 144.9
   },
   {
    "id": "rl-2048",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/rl-2048",
    "desc": "A 2048 agent that learns by self-play on a laptop in 20 minutes: n-tuple TD learning + expectimax, in Go",
-   "x": 251.2,
-   "y": 295.9
+   "x": 500.7,
+   "y": 213.0
   },
   {
    "id": "rustkill",
    "group": "tools",
    "url": "https://github.com/Matthew-Eucaristo/rustkill",
    "desc": "Reclaim the disk space Rust leaves behind (TUI): target folders found by cargo's own tag, Cargo registry and git caches, sccache, cargo install tools, rustup toolchains and rust-docs; Trash first, rustup and cargo's own commands only",
-   "x": 399.8,
-   "y": 72.6
+   "x": 561.8,
+   "y": 191.2
   },
   {
    "id": "s1",
    "group": "s1",
    "url": "https://github.com/Matthew-Eucaristo/s1",
    "desc": "Voice-first macOS agent — drive your whole Mac by voice: sees the screen via Accessibility, acts via clicks/typing, verifies every step. Fast local System 1 + pluggable System 2 LLM. Beta.",
-   "x": 357.6,
-   "y": 214.8
+   "x": 542.3,
+   "y": 117.5
   },
   {
    "id": "s1-landingpage",
    "group": "s1",
    "url": "https://github.com/Matthew-Eucaristo/s1-landingpage",
    "desc": "Landing page for S1",
-   "x": 331.4,
-   "y": 260.8
+   "x": 543.0,
+   "y": 79.6
   },
   {
    "id": "solitaire-rl",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/solitaire-rl",
    "desc": "Trying to make RL in Solitare with help of Devin Cloud (since it's still free)",
-   "x": 287.8,
-   "y": 230.9
+   "x": 557.5,
+   "y": 348
   },
   {
    "id": "spoor.nvim",
    "group": "nvim",
    "url": "https://github.com/Matthew-Eucaristo/spoor.nvim",
    "desc": "Follow the trail through a codebase in LazyVim: live call bow-tie, trace mode with notes, and what your agent changed. No AI, no index.",
-   "x": 410.4,
-   "y": 323.6
+   "x": 457.7,
+   "y": 78.2
   },
   {
    "id": "strong-2kernel-split-digraphs",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/strong-2kernel-split-digraphs",
    "desc": "Disproof and exact verifier for the strong 2-kernel half-bound open question in split digraphs (Nguyen, Scott, Seymour, EJC 2026)",
-   "x": 558.1,
-   "y": 293.2
+   "x": 386.4,
+   "y": 344.0
   },
   {
    "id": "tunewell",
    "group": "apps",
    "url": "https://github.com/Matthew-Eucaristo/tunewell",
    "desc": "Free, open-source instrument tuner in the browser. Accurate on guitar, bass, strings and piano. No ads, no install.",
-   "x": 214.8,
-   "y": 200.9
+   "x": 650.9,
+   "y": 245.5
   },
   {
    "id": "unicyclic-sqrt-spectral-radius-degrees",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/unicyclic-sqrt-spectral-radius-degrees",
    "desc": "Sharp lower bound and degree realizations for unicyclic graphs with spectral radius sqrt(k) (arXiv:2611.28588 Problem 2)",
-   "x": 604.2,
-   "y": 325.2
+   "x": 325.1,
+   "y": 291.8
   },
   {
    "id": "unipolar-cover-complexity",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/unipolar-cover-complexity",
    "desc": "NP-completeness of c_UNIP <= 2 and bipartite c_UNIP, plus improved chromatic bounds (arXiv:2611.35722 Questions 2 & 3)",
-   "x": 491.3,
-   "y": 153.1
+   "x": 360.1,
+   "y": 323.8
   },
   {
    "id": "universal-efx-draft-classification",
    "group": "math",
    "url": "https://github.com/Matthew-Eucaristo/universal-efx-draft-classification",
    "desc": "Complete classification of universal EFX drafts of lengths 2n and 2n-1 on K_n (arXiv:2611.41596 Conjecture 1)",
-   "x": 544.5,
-   "y": 64.7
+   "x": 238.7,
+   "y": 176.9
   },
   {
    "id": "wings-of-steel",
    "group": "games",
    "url": "https://github.com/Matthew-Eucaristo/wings-of-steel",
    "desc": "odm-gear titan action in the browser: lead an ai squadron, cover the engineers, seal the gate. three.js + vite.",
-   "x": 331.1,
-   "y": 291.0
+   "x": 440.3,
+   "y": 245.0
   }
  ],
  "edges": [
   [
    "Flip10",
    "#games",
+   "tag"
+  ],
+  [
+   "almost-symmetric-symmetrization-image",
+   "#math",
    "tag"
   ],
   [
@@ -393,6 +478,21 @@
   ],
   [
    "carousel-tournament-cyclic-hamilton",
+   "#math",
+   "tag"
+  ],
+  [
+   "chromatic-real-logconcavity-classes",
+   "#math",
+   "tag"
+  ],
+  [
+   "connected-cayley-density-abelian",
+   "#math",
+   "tag"
+  ],
+  [
+   "constant-sum-gap-partitions-union",
    "#math",
    "tag"
   ],
@@ -442,6 +542,11 @@
    "tag"
   ],
   [
+   "esi-set-interval-graphs-poly",
+   "#math",
+   "tag"
+  ],
+  [
    "fell",
    "#agents",
    "tag"
@@ -468,6 +573,11 @@
   ],
   [
    "good-vertex-edge-ideal-regularity",
+   "#math",
+   "tag"
+  ],
+  [
+   "inherent-two-rooted-leaf-deletion-disproof",
    "#math",
    "tag"
   ],
@@ -502,6 +612,21 @@
    "tag"
   ],
   [
+   "one-joined-path-trees-classification",
+   "#math",
+   "tag"
+  ],
+  [
+   "oriented-weak-coloring-gap",
+   "#math",
+   "tag"
+  ],
+  [
+   "ornamentation-lattice-min-chains",
+   "#math",
+   "tag"
+  ],
+  [
    "perfect-code-edge-repair-bounds",
    "#math",
    "tag"
@@ -509,6 +634,11 @@
   [
    "plain-gallery",
    "#on-device",
+   "tag"
+  ],
+  [
+   "pyranim-isomorphism-collision-limit",
+   "#math",
    "tag"
   ],
   [
