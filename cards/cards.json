@@ -2,6 +2,58 @@
   "seconds_per_slide": 5,
   "slides": [
     {
+      "repo": "agents-core",
+      "group": "agents",
+      "visual": "agents",
+      "kicker": "ai agents · one file",
+      "desc": "seven engineering principles every ai coding agent reads from one file. claude code, codex, gemini cli and more link to it.",
+      "stack": [
+        "markdown",
+        "posix sh",
+        "python"
+      ],
+      "where": "github.com/Matthew-Eucaristo/agents-core"
+    },
+    {
+      "repo": "wings of steel",
+      "group": "games",
+      "visual": "cables",
+      "kicker": "game · browser · first person",
+      "desc": "odm-gear titan action: swing on dual cables, lead a three-person ai squadron and cover the engineers sealing the south gate against five titan types.",
+      "stack": [
+        "three.js",
+        "vite",
+        "web audio"
+      ],
+      "where": "matthew-eucaristo.github.io/wings-of-steel"
+    },
+    {
+      "repo": "quoridor-zero",
+      "group": "games",
+      "visual": "quoridor",
+      "kicker": "reinforcement learning · browser",
+      "desc": "alphazero-style quoridor ai trained from scratch on one laptop, checked against an exact solver. play it or its benchmark bots in your browser.",
+      "stack": [
+        "c → wasm",
+        "mcts",
+        "mlx"
+      ],
+      "where": "matthew-eucaristo.github.io/quoridor-zero"
+    },
+    {
+      "repo": "s1",
+      "group": "agents",
+      "visual": "voice",
+      "kicker": "ai agent · macos",
+      "desc": "voice-first macos agent. a fast local system 1 acts; an llm system 2 is asked only when unsure. every step gated and logged.",
+      "stack": [
+        "swift 6",
+        "ax api",
+        "screencapturekit"
+      ],
+      "where": "s1-mac.pages.dev"
+    },
+    {
       "repo": "Fotoin",
       "group": "apps",
       "visual": "ghost",
@@ -29,32 +81,6 @@
       "where": "matthew-eucaristo.github.io/tunewell"
     },
     {
-      "repo": "s1",
-      "group": "s1",
-      "visual": "voice",
-      "kicker": "ai agent · macos",
-      "desc": "voice-first macos agent. a fast local system 1 acts; an llm system 2 is asked only when unsure. every step gated and logged.",
-      "stack": [
-        "swift 6",
-        "ax api",
-        "screencapturekit"
-      ],
-      "where": "s1-mac.pages.dev"
-    },
-    {
-      "repo": "quoridor-zero",
-      "group": "games",
-      "visual": "quoridor",
-      "kicker": "reinforcement learning · browser",
-      "desc": "alphazero-style quoridor ai trained from scratch on one laptop, checked against an exact solver. play it or its benchmark bots in your browser.",
-      "stack": [
-        "c → wasm",
-        "mcts",
-        "mlx"
-      ],
-      "where": "matthew-eucaristo.github.io/quoridor-zero"
-    },
-    {
       "repo": "Mouse Maze Mayhem",
       "group": "games",
       "visual": "maze",
@@ -79,19 +105,6 @@
       "where": "mob-run.pages.dev"
     },
     {
-      "repo": "decruft",
-      "group": "tools",
-      "visual": "storage",
-      "kicker": "dev tool · all in one",
-      "desc": "a better storage screen for programmers: one scan of what your dev machine has piled up, reclaimed through each tool's own command.",
-      "stack": [
-        "go",
-        "bubble tea",
-        "fell · nodekill · rustkill · flutterkill"
-      ],
-      "where": "github.com/Matthew-Eucaristo/decruft"
-    },
-    {
       "repo": "lately",
       "group": "tools",
       "visual": "timeline",
@@ -103,20 +116,6 @@
         "homebrew"
       ],
       "where": "brew install matthew-eucaristo/tap/lately"
-    },
-    {
-      "repo": "spoor.nvim",
-      "group": "nvim",
-      "visual": "bowtie",
-      "kicker": "neovim plugin",
-      "desc": "follow the trail through a codebase in neovim: a call bow-tie on K, trace mode with notes, and what your agent changed. no ai, no index.",
-      "stack": [
-        "lua",
-        "neovim",
-        "lsp",
-        "tree-sitter"
-      ],
-      "where": "github.com/Matthew-Eucaristo/spoor.nvim"
     }
   ]
 }

@@ -11,6 +11,7 @@ under prefers-reduced-motion. Releases come only from public repos, like the gra
 """
 
 import json
+import math
 import sys
 import textwrap
 from datetime import datetime
@@ -99,30 +100,10 @@ def crowd(c, a):
     return out
 
 
-def worktrees(c, a):
-    rows = [("agent-a3f9…", "only here", c["red"], 0.9), ("codex/7c1e", "app-tracked", c["orange"], 0.75),
-            ("cursor/q4k2", "safe", a, 0.6), ("shop-hotfix", "yours", c["muted"], 0.45)]
-    out = [f'<line x1="22" y1="18" x2="22" y2="168" stroke="{c["muted"]}" stroke-width="2"/>',
-           f'<text x="32" y="22" font-size="11" fill="{c["muted"]}">main</text>',
-           f'<rect class="scan" x="4" y="38" width="280" height="26" rx="4" fill="{a}" opacity="0.10"/>']
-    for i, (name, tag, col, size) in enumerate(rows):
-        y = 51 + i * 33
-        out += [
-            f'<path d="M22 {y - 16} q0 16 16 16 h6" fill="none" stroke="{c["muted"]}" stroke-width="2"/>',
-            f'<circle cx="48" cy="{y}" r="4" fill="{col}"/>',
-            f'<text x="58" y="{y + 4}" font-size="11" fill="{c["text"]}">{name}</text>',
-            f'<rect x="150" y="{y - 4}" width="{70 * size:.0f}" height="8" rx="3" fill="{c["border"]}"/>',
-            f'<rect class="{"strip" if tag == "safe" else ""}" x="150" y="{y - 4}" width="{70 * size:.0f}" height="8" rx="3" fill="{col}" opacity="0.8"/>',
-            f'<text x="282" y="{y + 4}" text-anchor="end" font-size="10" fill="{col}">{tag}</text>',
-        ]
-    out.append(f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">evidence first · trash + rescue bundle</text>')
-    return out
-
-
 def timeline(c, a):
     rows = [("14:49", "▲", "high", c["orange"], "launch agent added"), ("14:52", "✖", "crit", c["red"], "system extension added"),
             ("14:53", "▲", "high", c["orange"], "app crashed ×3"), ("14:58", "▲", "high", c["orange"], "screen recording allowed"),
-            ("15:01", "●", "med", c["s1"], "shell startup file changed")]
+            ("15:01", "●", "med", c["yellow"], "shell startup file changed")]
     out = []
     for i, (t, g, lvl, col, what) in enumerate(rows):
         y = 26 + i * 30
@@ -133,46 +114,6 @@ def timeline(c, a):
     out.append(f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">unified log → classified timeline</text>')
     return out
 
-
-def bowtie(c, a):
-    left, right, cx, cy = ["CartPage", "api/orders", "retry()"], ["validate()", "charge()", "receipt()"], 144, 92
-    out = []
-    for side, names in ((-1, left), (1, right)):
-        for i, name in enumerate(names):
-            y = 42 + i * 50
-            x = cx + side * 104
-            x0, x1 = (x + 34, cx - 40) if side < 0 else (cx + 40, x - 34)
-            d = f"M{x0} {y} C{(x0 + x1) / 2} {y} {(x0 + x1) / 2} {cy} {x1} {cy}" if side < 0 else \
-                f"M{x0} {cy} C{(x0 + x1) / 2} {cy} {(x0 + x1) / 2} {y} {x1} {y}"
-            out += [
-                f'<path class="flow" d="{d}" fill="none" stroke="{c["border"]}" stroke-width="1.5" stroke-dasharray="4 4"/>',
-                f'<circle r="3" fill="{a}"><animateMotion dur="2.4s" begin="{i * 0.5 + (side > 0) * 1.2:.1f}s" repeatCount="indefinite" path="{d}"/></circle>',
-                f'<text x="{x}" y="{y + 4}" text-anchor="middle" font-size="11" fill="{c["text"]}">{name}</text>',
-            ]
-    out += [f'<rect x="{cx - 40}" y="{cy - 14}" width="80" height="28" rx="6" fill="{a}" opacity="0.15" stroke="{a}"/>',
-            f'<text x="{cx}" y="{cy + 4}" text-anchor="middle" font-size="12" font-weight="700" fill="{a}">checkout()</text>',
-            f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">callers ← focus → callees</text>']
-    return out
-
-
-def storage(c, a):
-    rows = [("xcode", "xcrun simctl delete unavailable", c["orange"], 70, True), ("go", "go clean -cache", a, 46, True),
-            ("node_modules", "via nodekill", c["nvim"], 58, False), ("homebrew", "brew autoremove", c["games"], 34, True),
-            ("docker", "docker system prune", c["misc"], 40, True)]
-    out = [f'<text x="8" y="14" font-size="10" fill="{c["muted"]}">disk</text>',
-           f'<rect x="8" y="20" width="272" height="16" rx="4" fill="{c["border"]}" opacity="0.5"/>']
-    x = 8
-    for i, (_, _, col, w, safe) in enumerate(rows):
-        cls = f' class="strip" style="animation-delay:{i * 0.35:.2f}s"' if safe else ""
-        out.append(f'<rect{cls} x="{x}" y="20" width="{w}" height="16" fill="{col}" opacity="0.85"/>')
-        x += w
-    for i, (name, cmd, col, _, _) in enumerate(rows):
-        y = 64 + i * 25
-        out += [f'<circle cx="14" cy="{y - 4}" r="4" fill="{col}"/>',
-                f'<text x="26" y="{y}" font-size="11" fill="{c["text"]}">{name}</text>',
-                f'<text x="282" y="{y}" text-anchor="end" font-size="10" fill="{c["muted"]}">{esc(cmd)}</text>']
-    out.append(f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">one scan · each tool cleans its own</text>')
-    return out
 
 
 def ghost(c, a):
@@ -244,8 +185,46 @@ def tuner(c, a):
     return out
 
 
-VISUALS = {"ghost": ghost, "voice": voice, "maze": maze, "crowd": crowd, "worktrees": worktrees, "timeline": timeline, "bowtie": bowtie,
-           "storage": storage, "quoridor": quoridor, "tuner": tuner}
+def agents(c, a):
+    names = ["claude code", "codex", "gemini cli", "opencode"]
+    out = [f'<rect x="64" y="8" width="160" height="30" rx="6" fill="{a}" opacity="0.15" stroke="{a}"/>',
+           f'<text x="144" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="{a}">~/.agents/AGENTS.md</text>']
+    for i, name in enumerate(names):
+        x = 36 + i * 72
+        d = f"M144 38 C144 100 {x} 90 {x} 140"
+        out += [f'<path class="flow" d="{d}" fill="none" stroke="{c["border"]}" stroke-width="1.5" stroke-dasharray="4 4"/>',
+                f'<circle r="3" fill="{a}"><animateMotion dur="2.4s" begin="{-i * 0.6:.1f}s" repeatCount="indefinite" path="{d}"/></circle>',
+                f'<rect x="{x - 34}" y="140" width="68" height="22" rx="11" fill="{c["bg"]}" stroke="{c["border"]}"/>',
+                f'<text x="{x}" y="155" text-anchor="middle" font-size="10" fill="{c["text"]}">{name}</text>']
+    out.append(f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">seven principles · one file · every agent</text>')
+    return out
+
+
+def cables(c, a):
+    left, right, length = (96, 22), (192, 22), 112
+    pivot = ((left[0] + right[0]) / 2, 22)
+    angles = [52 * math.sin(2 * math.pi * k / 24) for k in range(25)]
+    pts = [(pivot[0] + length * math.sin(math.radians(t)), pivot[1] + length * math.cos(math.radians(t))) for t in angles]
+    xs = ";".join(f"{x:.1f}" for x, _ in pts)
+    ys = ";".join(f"{y:.1f}" for _, y in pts)
+    anim = (f'<animate attributeName="{{}}" dur="3s" repeatCount="indefinite" values="{{}}"/>')
+    out = [f'<rect x="72" y="22" width="48" height="146" fill="{c["border"]}" opacity="0.6"/>',
+           f'<rect x="168" y="22" width="48" height="146" fill="{c["border"]}" opacity="0.6"/>',
+           f'<rect x="8" y="96" width="40" height="72" fill="{c["border"]}" opacity="0.35"/>',
+           f'<rect x="236" y="62" width="34" height="106" rx="6" fill="{c["red"]}" opacity="0.8"/>',
+           f'<circle cx="253" cy="50" r="13" fill="{c["red"]}" opacity="0.8"/>',
+           f'<rect class="nape" x="262" y="60" width="10" height="8" rx="2" fill="{a}"/>']
+    for ax, ay in (left, right):
+        out.append(f'<line x1="{ax}" y1="{ay}" x2="{pts[0][0]:.1f}" y2="{pts[0][1]:.1f}" stroke="{c["text"]}" stroke-width="1.2" opacity="0.7">'
+                   + anim.format("x2", xs) + anim.format("y2", ys) + "</line>")
+        out.append(f'<circle cx="{ax}" cy="{ay}" r="2.5" fill="{c["text"]}"/>')
+    out.append(f'<circle cx="{pts[0][0]:.1f}" cy="{pts[0][1]:.1f}" r="6" fill="{a}">' + anim.format("cx", xs) + anim.format("cy", ys) + "</circle>")
+    out.append(f'<text x="144" y="196" text-anchor="middle" font-size="11" fill="{c["muted"]}">dual cables · aim for the nape</text>')
+    return out
+
+
+VISUALS = {"agents": agents, "cables": cables, "ghost": ghost, "voice": voice, "maze": maze, "crowd": crowd, "timeline": timeline,
+           "quoridor": quoridor, "tuner": tuner}
 
 SKETCH_CSS = (
     ".wave{transform-box:fill-box;transform-origin:center;animation:wave 1.1s ease-in-out infinite}"
@@ -259,8 +238,7 @@ SKETCH_CSS = (
     "@keyframes hp{0%,75%{transform:scaleX(1)}95%,100%{transform:scaleX(.25)}}"
     ".scan{animation:scan 4s steps(1) infinite}"
     "@keyframes scan{0%{transform:translateY(0)}25%{transform:translateY(33px)}50%{transform:translateY(66px)}75%{transform:translateY(99px)}}"
-    ".strip{transform-box:fill-box;transform-origin:left;animation:strip 4s ease-in-out infinite}"
-    "@keyframes strip{0%,45%{transform:scaleX(1)}60%,90%{transform:scaleX(.08)}100%{transform:scaleX(1)}}"
+    ".nape{animation:nape 1s steps(1) infinite}@keyframes nape{50%{opacity:.2}}"
     ".row{opacity:0;animation:row 5s ease-out infinite}"
     "@keyframes row{0%{opacity:0;transform:translateX(-8px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}"
     ".flow{animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-8}}"

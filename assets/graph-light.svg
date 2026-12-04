@@ -1,316 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-label="graph of public projects: dev tools, the homebrew tap, s1, neovim plugins, games and apps">
-<style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.flow{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-8}}@media (prefers-reduced-motion:reduce){.flow{animation:none}.pulse{display:none}}</style>
-<rect x="0.5" y="0.5" width="879" height="399" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="graph of public projects: ai agents, rl and games, on-device apps, mac tools and math proofs">
+<style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect x="0.5" y="0.5" width="879" height="319" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <path d="M0.5 12.5 a12 12 0 0 1 12 -12 h855 a12 12 0 0 1 12 12 v19.5 h-879 z" fill="#f6f8fa"/>
 <line x1="0.5" y1="32" x2="879.5" y2="32" stroke="#d0d7de"/>
 <text x="20" y="21" font-size="12" fill="#656d76"><tspan fill="#1a7f37">~</tspan> $ graph --public</text>
-<text x="860" y="21" text-anchor="end" font-size="12" fill="#656d76">50 nodes · 57 links</text>
-<line x1="541.0" y1="298.2" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="406.6" y1="108.9" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="245.2" y1="129.5" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="363.1" y1="348" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="380.5" y1="135.5" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="506.0" y1="60" x2="496.0" y2="127.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="355.7" y1="273.4" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="240.3" y1="83.2" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="272.5" y1="265.9" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="357.9" y1="348" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="267.4" y1="207.2" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="553.9" y1="224.9" x2="508.8" y2="242.8" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" class="flow"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="4.5s" begin="4.4s" repeatCount="indefinite" path="M553.9 224.9 L508.8 242.8"/></circle>
-<line x1="553.9" y1="224.9" x2="582.2" y2="258.7" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" class="flow"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="5.5s" begin="4.8s" repeatCount="indefinite" path="M553.9 224.9 L582.2 258.7"/></circle>
-<line x1="553.9" y1="224.9" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="4.0s" begin="5.2s" repeatCount="indefinite" path="M553.9 224.9 L515.1 153.5"/></circle>
-<line x1="553.9" y1="224.9" x2="502.6" y2="182.8" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" class="flow"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="5.0s" begin="5.6s" repeatCount="indefinite" path="M553.9 224.9 L502.6 182.8"/></circle>
-<line x1="553.9" y1="224.9" x2="561.8" y2="191.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" class="flow"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="3.5s" begin="6.0s" repeatCount="indefinite" path="M553.9 224.9 L561.8 191.2"/></circle>
-<line x1="333.7" y1="135.2" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="368.0" y1="274.7" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="330.1" y1="210.6" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="249.1" y1="68.4" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="295.5" y1="261.3" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="508.8" y1="242.8" x2="496.0" y2="127.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="508.8" y1="242.8" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="5.5s" begin="8.8s" repeatCount="indefinite" path="M508.8 242.8 L515.1 153.5"/></circle>
-<line x1="300.1" y1="85.5" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="582.2" y1="258.7" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="5.0s" begin="9.6s" repeatCount="indefinite" path="M582.2 258.7 L515.1 153.5"/></circle>
-<line x1="633.3" y1="186.3" x2="627.4" y2="216.0" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="345.1" y1="141.9" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="363.3" y1="348" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="391.3" y1="60" x2="446.9" y2="60" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="580.7" y1="157.9" x2="578.5" y2="128.0" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="580.7" y1="157.9" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="3.5s" begin="12.0s" repeatCount="indefinite" path="M580.7 157.9 L515.1 153.5"/></circle>
-<line x1="516.6" y1="270.6" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="502.6" y1="182.8" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="5.5s" begin="12.8s" repeatCount="indefinite" path="M502.6 182.8 L515.1 153.5"/></circle>
-<line x1="244.5" y1="200.0" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="352.6" y1="283.4" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="327.1" y1="116.6" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="358.5" y1="210.8" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="267.3" y1="241.8" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="610.0" y1="290.6" x2="627.4" y2="216.0" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="243.2" y1="60" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="426.2" y1="185.8" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="318.5" y1="144.9" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="500.7" y1="213.0" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="561.8" y1="191.2" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#1a7f37" opacity="0.8"><animateMotion dur="4.0s" begin="17.2s" repeatCount="indefinite" path="M561.8 191.2 L515.1 153.5"/></circle>
-<line x1="542.3" y1="117.5" x2="496.0" y2="127.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="542.3" y1="117.5" x2="578.5" y2="128.0" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="542.3" y1="117.5" x2="515.1" y2="153.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#9a6700" opacity="0.8"><animateMotion dur="4.5s" begin="18.4s" repeatCount="indefinite" path="M542.3 117.5 L515.1 153.5"/></circle>
-<line x1="543.0" y1="79.6" x2="542.3" y2="117.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="1"/>
-<circle class="pulse" r="1.8" fill="#9a6700" opacity="0.8"><animateMotion dur="5.5s" begin="18.8s" repeatCount="indefinite" path="M543.0 79.6 L542.3 117.5"/></circle>
-<line x1="557.5" y1="348" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="457.7" y1="78.2" x2="496.0" y2="127.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="457.7" y1="78.2" x2="446.9" y2="60" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="386.4" y1="344.0" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="650.9" y1="245.5" x2="627.4" y2="216.0" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="325.1" y1="291.8" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="360.1" y1="323.8" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="238.7" y1="176.9" x2="333.2" y2="213.2" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
-<line x1="440.3" y1="245.0" x2="527.8" y2="321.5" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<text x="860" y="21" text-anchor="end" font-size="12" fill="#656d76">41 repos</text>
+<line x1="598.0" y1="188.2" x2="548.6" y2="187.3" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="345.5" y1="86.3" x2="372.5" y2="131.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="421.6" y1="262.1" x2="423.9" y2="215.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="366.5" y1="234.4" x2="327.8" y2="203.9" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="471.5" y1="236.7" x2="423.9" y2="215.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="562.8" y1="125.5" x2="548.6" y2="187.3" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="286.8" y1="233.4" x2="327.8" y2="203.9" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="499.1" y1="158.1" x2="548.6" y2="187.3" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="499.1" y1="158.1" x2="463.2" y2="127.7" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="497.5" y1="89.9" x2="463.2" y2="127.7" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="410.9" y1="169.5" x2="372.5" y2="131.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="410.9" y1="169.5" x2="423.9" y2="215.6" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="427.8" y1="98.2" x2="463.2" y2="127.7" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="292.1" y1="174.3" x2="327.8" y2="203.9" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="543.8" y1="231.0" x2="548.6" y2="187.3" stroke="#d0d7de" stroke-width="1.2" stroke-opacity="0.6"/>
 <g>
-<circle cx="515.1" cy="153.5" r="7.5" fill="#1a7f37"/>
-<text x="515.1" y="173.0" text-anchor="middle" font-size="11" fill="#1f2328">homebrew-tap</text>
+<circle cx="499.1" cy="158.1" r="5.6" fill="#0969da"/>
+<text x="499.1" y="175.7" text-anchor="middle" font-size="11" fill="#1f2328">quoridor-zero</text>
 </g>
 <g>
-<circle cx="553.9" cy="224.9" r="6.9" fill="#1a7f37"/>
-<text x="553.9" y="243.8" text-anchor="middle" font-size="11" fill="#1f2328">decruft</text>
+<circle cx="410.9" cy="169.5" r="5.6" fill="#8250df"/>
+<text x="410.9" y="187.1" text-anchor="middle" font-size="11" fill="#1f2328">s1</text>
 </g>
 <g>
-<circle cx="542.3" cy="117.5" r="6.5" fill="#9a6700"/>
-<text x="542.3" y="136.0" text-anchor="middle" font-size="11" fill="#1f2328">s1</text>
+<circle cx="598.0" cy="188.2" r="5.0" fill="#0969da"/>
+<text x="598.0" y="205.2" text-anchor="middle" font-size="11" fill="#1f2328">flip10</text>
 </g>
 <g>
-<circle cx="508.8" cy="242.8" r="6.1" fill="#1a7f37"/>
-<text x="508.8" y="260.9" text-anchor="middle" font-size="11" fill="#1f2328">fell</text>
+<circle cx="345.5" cy="86.3" r="5.0" fill="#8250df"/>
+<text x="345.5" y="103.3" text-anchor="middle" font-size="11" fill="#1f2328">agents-core</text>
 </g>
 <g>
-<circle cx="582.2" cy="258.7" r="5.6" fill="#1a7f37"/>
-<text x="582.2" y="276.3" text-anchor="middle" font-size="11" fill="#1f2328">flutterkill</text>
+<circle cx="421.6" cy="262.1" r="5.0" fill="#1a7f37"/>
+<text x="421.6" y="279.1" text-anchor="middle" font-size="11" fill="#1f2328">decruft</text>
 </g>
 <g>
-<circle cx="580.7" cy="157.9" r="5.6" fill="#1a7f37"/>
-<text x="580.7" y="175.5" text-anchor="middle" font-size="11" fill="#1f2328">lately</text>
+<circle cx="366.5" cy="234.4" r="5.0" fill="#1b7c83"/>
+<text x="366.5" y="251.4" text-anchor="middle" font-size="11" fill="#1f2328">fotoin</text>
 </g>
 <g>
-<circle cx="502.6" cy="182.8" r="5.6" fill="#1a7f37"/>
-<text x="502.6" y="200.4" text-anchor="middle" font-size="11" fill="#1f2328">nodekill</text>
+<circle cx="471.5" cy="236.7" r="5.0" fill="#1a7f37"/>
+<text x="471.5" y="253.7" text-anchor="middle" font-size="11" fill="#1f2328">lately</text>
 </g>
 <g>
-<circle cx="561.8" cy="191.2" r="5.6" fill="#1a7f37"/>
-<text x="561.8" y="208.8" text-anchor="middle" font-size="11" fill="#1f2328">rustkill</text>
+<circle cx="562.8" cy="125.5" r="5.0" fill="#0969da"/>
+<text x="562.8" y="142.5" text-anchor="middle" font-size="11" fill="#1f2328">mob-run</text>
 </g>
 <g>
-<circle cx="457.7" cy="78.2" r="5.6" fill="#8250df"/>
-<text x="457.7" y="95.8" text-anchor="middle" font-size="11" fill="#1f2328">spoor.nvim</text>
+<circle cx="286.8" cy="233.4" r="5.0" fill="#1b7c83"/>
+<text x="286.8" y="250.4" text-anchor="middle" font-size="11" fill="#1f2328">plain-gallery</text>
 </g>
 <g>
-<circle cx="541.0" cy="298.2" r="5.0" fill="#0969da"/>
-<text x="541.0" y="315.2" text-anchor="middle" font-size="11" fill="#1f2328">flip10</text>
+<circle cx="497.5" cy="89.9" r="5.0" fill="#0969da"/>
+<text x="497.5" y="106.9" text-anchor="middle" font-size="11" fill="#1f2328">rl-2048</text>
 </g>
 <g>
-<circle cx="406.6" cy="108.9" r="5.0" fill="#bf3989"/>
-<text x="406.6" y="125.9" text-anchor="middle" font-size="11" fill="#1f2328">almost-symmetric-symmetrization-image</text>
+<circle cx="427.8" cy="98.2" r="5.0" fill="#0969da"/>
+<text x="427.8" y="115.2" text-anchor="middle" font-size="11" fill="#1f2328">solitaire-rl</text>
 </g>
 <g>
-<circle cx="245.2" cy="129.5" r="5.0" fill="#bf3989"/>
-<text x="245.2" y="146.5" text-anchor="middle" font-size="11" fill="#1f2328">alon-tarsi-ohba-extremal-and-multigraph-gap</text>
+<circle cx="292.1" cy="174.3" r="5.0" fill="#1b7c83"/>
+<text x="292.1" y="191.3" text-anchor="middle" font-size="11" fill="#1f2328">tunewell</text>
 </g>
 <g>
-<circle cx="363.1" cy="348" r="5.0" fill="#bf3989"/>
-<text x="363.1" y="365.0" text-anchor="middle" font-size="11" fill="#1f2328">av-3421-4312-cycle-type</text>
+<circle cx="543.8" cy="231.0" r="5.0" fill="#0969da"/>
+<text x="543.8" y="248.0" text-anchor="middle" font-size="11" fill="#1f2328">wings-of-steel</text>
 </g>
 <g>
-<circle cx="380.5" cy="135.5" r="5.0" fill="#bf3989"/>
-<text x="380.5" y="152.5" text-anchor="middle" font-size="11" fill="#1f2328">bipartite-even-q-kernels</text>
+<circle cx="282.0" cy="124.8" r="11.4" fill="#bf3989"/>
+<text x="282.0" y="148.2" text-anchor="middle" font-size="11" fill="#1f2328">28 math proofs</text>
 </g>
 <g>
-<circle cx="506.0" cy="60" r="5.0" fill="#bf3989"/>
-<text x="506.0" y="77.0" text-anchor="middle" font-size="11" fill="#1f2328">blockies</text>
+<circle cx="548.6" cy="187.3" r="2.5" fill="#656d76"/>
+<text x="548.6" y="201.8" text-anchor="middle" font-size="11" fill="#656d76">#games</text>
 </g>
 <g>
-<circle cx="355.7" cy="273.4" r="5.0" fill="#bf3989"/>
-<text x="355.7" y="290.4" text-anchor="middle" font-size="11" fill="#1f2328">bruhat-intervals-polytopal-lean4</text>
+<circle cx="423.9" cy="215.6" r="2.5" fill="#656d76"/>
+<text x="423.9" y="230.1" text-anchor="middle" font-size="11" fill="#656d76">#macos</text>
 </g>
 <g>
-<circle cx="240.3" cy="83.2" r="5.0" fill="#bf3989"/>
-<text x="240.3" y="100.2" text-anchor="middle" font-size="11" fill="#1f2328">carousel-tournament-cyclic-hamilton</text>
+<circle cx="327.8" cy="203.9" r="2.5" fill="#656d76"/>
+<text x="327.8" y="218.4" text-anchor="middle" font-size="11" fill="#656d76">#on-device</text>
 </g>
 <g>
-<circle cx="272.5" cy="265.9" r="5.0" fill="#bf3989"/>
-<text x="272.5" y="282.9" text-anchor="middle" font-size="11" fill="#1f2328">chromatic-real-logconcavity-classes</text>
+<circle cx="463.2" cy="127.7" r="2.5" fill="#656d76"/>
+<text x="463.2" y="142.2" text-anchor="middle" font-size="11" fill="#656d76">#rl</text>
 </g>
 <g>
-<circle cx="357.9" cy="348" r="5.0" fill="#bf3989"/>
-<text x="357.9" y="365.0" text-anchor="middle" font-size="11" fill="#1f2328">connected-cayley-density-abelian</text>
+<circle cx="372.5" cy="131.6" r="2.5" fill="#656d76"/>
+<text x="372.5" y="146.1" text-anchor="middle" font-size="11" fill="#656d76">#agents</text>
 </g>
-<g>
-<circle cx="267.4" cy="207.2" r="5.0" fill="#bf3989"/>
-<text x="267.4" y="224.2" text-anchor="middle" font-size="11" fill="#1f2328">constant-sum-gap-partitions-union</text>
-</g>
-<g>
-<circle cx="333.7" cy="135.2" r="5.0" fill="#bf3989"/>
-<text x="333.7" y="152.2" text-anchor="middle" font-size="11" fill="#1f2328">degree-forcing-abelian-cayley-hosts</text>
-</g>
-<g>
-<circle cx="368.0" cy="274.7" r="5.0" fill="#bf3989"/>
-<text x="368.0" y="291.7" text-anchor="middle" font-size="11" fill="#1f2328">directed-weak-coloring-numbers</text>
-</g>
-<g>
-<circle cx="330.1" cy="210.6" r="5.0" fill="#bf3989"/>
-<text x="330.1" y="227.6" text-anchor="middle" font-size="11" fill="#1f2328">distance-hereditary-odd-chromatic</text>
-</g>
-<g>
-<circle cx="249.1" cy="68.4" r="5.0" fill="#bf3989"/>
-<text x="249.1" y="85.4" text-anchor="middle" font-size="11" fill="#1f2328">double-star-abelian-cayley-hosts</text>
-</g>
-<g>
-<circle cx="295.5" cy="261.3" r="5.0" fill="#bf3989"/>
-<text x="295.5" y="278.3" text-anchor="middle" font-size="11" fill="#1f2328">esi-set-interval-graphs-poly</text>
-</g>
-<g>
-<circle cx="300.1" cy="85.5" r="5.0" fill="#bf3989"/>
-<text x="300.1" y="102.5" text-anchor="middle" font-size="11" fill="#1f2328">flow-reconfiguration-zk-to-k</text>
-</g>
-<g>
-<circle cx="633.3" cy="186.3" r="5.0" fill="#1b7c83"/>
-<text x="633.3" y="203.3" text-anchor="middle" font-size="11" fill="#1f2328">fotoin</text>
-</g>
-<g>
-<circle cx="345.1" cy="141.9" r="5.0" fill="#bf3989"/>
-<text x="345.1" y="158.9" text-anchor="middle" font-size="11" fill="#1f2328">good-vertex-edge-ideal-regularity</text>
-</g>
-<g>
-<circle cx="363.3" cy="348" r="5.0" fill="#bf3989"/>
-<text x="363.3" y="365.0" text-anchor="middle" font-size="11" fill="#1f2328">inherent-two-rooted-leaf-deletion-disproof</text>
-</g>
-<g>
-<circle cx="391.3" cy="60" r="5.0" fill="#8250df"/>
-<text x="391.3" y="77.0" text-anchor="middle" font-size="11" fill="#1f2328">jupynvim</text>
-</g>
-<g>
-<circle cx="516.6" cy="270.6" r="5.0" fill="#0969da"/>
-<text x="516.6" y="287.6" text-anchor="middle" font-size="11" fill="#1f2328">mob-run</text>
-</g>
-<g>
-<circle cx="244.5" cy="200.0" r="5.0" fill="#bf3989"/>
-<text x="244.5" y="217.0" text-anchor="middle" font-size="11" fill="#1f2328">non-overlapping-unidomination-thresholds</text>
-</g>
-<g>
-<circle cx="352.6" cy="283.4" r="5.0" fill="#bf3989"/>
-<text x="352.6" y="300.4" text-anchor="middle" font-size="11" fill="#1f2328">one-joined-path-trees-classification</text>
-</g>
-<g>
-<circle cx="327.1" cy="116.6" r="5.0" fill="#bf3989"/>
-<text x="327.1" y="133.6" text-anchor="middle" font-size="11" fill="#1f2328">oriented-weak-coloring-gap</text>
-</g>
-<g>
-<circle cx="358.5" cy="210.8" r="5.0" fill="#bf3989"/>
-<text x="358.5" y="227.8" text-anchor="middle" font-size="11" fill="#1f2328">ornamentation-lattice-min-chains</text>
-</g>
-<g>
-<circle cx="267.3" cy="241.8" r="5.0" fill="#bf3989"/>
-<text x="267.3" y="258.8" text-anchor="middle" font-size="11" fill="#1f2328">perfect-code-edge-repair-bounds</text>
-</g>
-<g>
-<circle cx="610.0" cy="290.6" r="5.0" fill="#1b7c83"/>
-<text x="610.0" y="307.6" text-anchor="middle" font-size="11" fill="#1f2328">plain-gallery</text>
-</g>
-<g>
-<circle cx="243.2" cy="60" r="5.0" fill="#bf3989"/>
-<text x="243.2" y="77.0" text-anchor="middle" font-size="11" fill="#1f2328">pyranim-isomorphism-collision-limit</text>
-</g>
-<g>
-<circle cx="426.2" cy="185.8" r="5.0" fill="#0969da"/>
-<text x="426.2" y="202.8" text-anchor="middle" font-size="11" fill="#1f2328">quoridor-zero</text>
-</g>
-<g>
-<circle cx="318.5" cy="144.9" r="5.0" fill="#bf3989"/>
-<text x="318.5" y="161.9" text-anchor="middle" font-size="11" fill="#1f2328">reversible-threshold-conversion-bounds</text>
-</g>
-<g>
-<circle cx="500.7" cy="213.0" r="5.0" fill="#0969da"/>
-<text x="500.7" y="230.0" text-anchor="middle" font-size="11" fill="#1f2328">rl-2048</text>
-</g>
-<g>
-<circle cx="543.0" cy="79.6" r="5.0" fill="#9a6700"/>
-<text x="543.0" y="96.6" text-anchor="middle" font-size="11" fill="#1f2328">s1-landingpage</text>
-</g>
-<g>
-<circle cx="557.5" cy="348" r="5.0" fill="#0969da"/>
-<text x="557.5" y="365.0" text-anchor="middle" font-size="11" fill="#1f2328">solitaire-rl</text>
-</g>
-<g>
-<circle cx="386.4" cy="344.0" r="5.0" fill="#bf3989"/>
-<text x="386.4" y="361.0" text-anchor="middle" font-size="11" fill="#1f2328">strong-2kernel-split-digraphs</text>
-</g>
-<g>
-<circle cx="650.9" cy="245.5" r="5.0" fill="#1b7c83"/>
-<text x="650.9" y="262.5" text-anchor="middle" font-size="11" fill="#1f2328">tunewell</text>
-</g>
-<g>
-<circle cx="325.1" cy="291.8" r="5.0" fill="#bf3989"/>
-<text x="325.1" y="308.8" text-anchor="middle" font-size="11" fill="#1f2328">unicyclic-sqrt-spectral-radius-degrees</text>
-</g>
-<g>
-<circle cx="360.1" cy="323.8" r="5.0" fill="#bf3989"/>
-<text x="360.1" y="340.8" text-anchor="middle" font-size="11" fill="#1f2328">unipolar-cover-complexity</text>
-</g>
-<g>
-<circle cx="238.7" cy="176.9" r="5.0" fill="#bf3989"/>
-<text x="238.7" y="193.9" text-anchor="middle" font-size="11" fill="#1f2328">universal-efx-draft-classification</text>
-</g>
-<g>
-<circle cx="440.3" cy="245.0" r="5.0" fill="#0969da"/>
-<text x="440.3" y="262.0" text-anchor="middle" font-size="11" fill="#1f2328">wings-of-steel</text>
-</g>
-<g>
-<circle cx="620.6" cy="322.2" r="3.5" fill="#bf3989"/>
-<text x="620.6" y="337.7" text-anchor="middle" font-size="11" fill="#1f2328">crypto-cycle-signals</text>
-</g>
-<g>
-<circle cx="333.2" cy="213.2" r="2.5" fill="#656d76"/>
-<text x="333.2" y="227.7" text-anchor="middle" font-size="11" fill="#656d76">#math</text>
-</g>
-<g>
-<circle cx="527.8" cy="321.5" r="2.5" fill="#656d76"/>
-<text x="527.8" y="336.0" text-anchor="middle" font-size="11" fill="#656d76">#games</text>
-</g>
-<g>
-<circle cx="496.0" cy="127.6" r="2.5" fill="#656d76"/>
-<text x="496.0" y="142.1" text-anchor="middle" font-size="11" fill="#656d76">#agents</text>
-</g>
-<g>
-<circle cx="627.4" cy="216.0" r="2.5" fill="#656d76"/>
-<text x="627.4" y="230.5" text-anchor="middle" font-size="11" fill="#656d76">#on-device</text>
-</g>
-<g>
-<circle cx="578.5" cy="128.0" r="2.5" fill="#656d76"/>
-<text x="578.5" y="142.5" text-anchor="middle" font-size="11" fill="#656d76">#macos</text>
-</g>
-<g>
-<circle cx="446.9" cy="60" r="2.5" fill="#656d76"/>
-<text x="446.9" y="74.5" text-anchor="middle" font-size="11" fill="#656d76">#neovim</text>
-</g>
-<circle cx="24" cy="384" r="3.5" fill="#1a7f37"/>
-<text x="32" y="388" font-size="11" fill="#656d76">dev tools</text>
-<circle cx="107.4" cy="384" r="3.5" fill="#9a6700"/>
-<text x="115.4" y="388" font-size="11" fill="#656d76">s1</text>
-<circle cx="144.60000000000002" cy="384" r="3.5" fill="#8250df"/>
-<text x="152.60000000000002" y="388" font-size="11" fill="#656d76">neovim</text>
-<circle cx="208.20000000000002" cy="384" r="3.5" fill="#0969da"/>
-<text x="216.20000000000002" y="388" font-size="11" fill="#656d76">games</text>
-<circle cx="265.20000000000005" cy="384" r="3.5" fill="#1b7c83"/>
-<text x="273.20000000000005" y="388" font-size="11" fill="#656d76">apps</text>
-<circle cx="315.6" cy="384" r="3.5" fill="#bf3989"/>
-<text x="323.6" y="388" font-size="11" fill="#656d76">math</text>
-<line x1="362.0" y1="384" x2="380.0" y2="384" stroke="#656d76" stroke-dasharray="4 4"/>
-<text x="386.0" y="388" font-size="11" fill="#656d76">depends on</text>
-<text x="860" y="388" text-anchor="end" font-size="11" fill="#656d76">public repos only · graph/build.py</text>
+<circle cx="24" cy="304" r="3.5" fill="#8250df"/>
+<text x="32" y="308" font-size="11" fill="#656d76">ai agents</text>
+<circle cx="107.4" cy="304" r="3.5" fill="#0969da"/>
+<text x="115.4" y="308" font-size="11" fill="#656d76">rl + games</text>
+<circle cx="197.4" cy="304" r="3.5" fill="#1b7c83"/>
+<text x="205.4" y="308" font-size="11" fill="#656d76">apps</text>
+<circle cx="247.8" cy="304" r="3.5" fill="#1a7f37"/>
+<text x="255.8" y="308" font-size="11" fill="#656d76">mac tools</text>
+<circle cx="331.20000000000005" cy="304" r="3.5" fill="#bf3989"/>
+<text x="339.20000000000005" y="308" font-size="11" fill="#656d76">math</text>
+<text x="860" y="308" text-anchor="end" font-size="11" fill="#656d76">public repos only · graph/build.py</text>
 </svg>

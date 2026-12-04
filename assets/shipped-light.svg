@@ -14,15 +14,15 @@
 </g>
 <g>
 <rect x="192" y="46" width="160" height="50" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-<circle cx="208" cy="63" r="3.5" fill="#1a7f37"/>
+<circle cx="208" cy="63" r="3.5" fill="#bf3989"/>
 <text x="220" y="67" font-size="13" font-weight="700" fill="#1f2328">flutterkill</text>
-<text x="208" y="87" font-size="11" fill="#1a7f37">v0.4.0<tspan fill="#656d76">  ·  nov 12</tspan></text>
+<text x="208" y="87" font-size="11" fill="#bf3989">v0.4.0<tspan fill="#656d76">  ·  nov 12</tspan></text>
 </g>
 <g>
 <rect x="360" y="46" width="160" height="50" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-<circle cx="376" cy="63" r="3.5" fill="#1a7f37"/>
+<circle cx="376" cy="63" r="3.5" fill="#bf3989"/>
 <text x="388" y="67" font-size="13" font-weight="700" fill="#1f2328">rustkill</text>
-<text x="376" y="87" font-size="11" fill="#1a7f37">v0.1.0<tspan fill="#656d76">  ·  nov 6</tspan></text>
+<text x="376" y="87" font-size="11" fill="#bf3989">v0.1.0<tspan fill="#656d76">  ·  nov 6</tspan></text>
 </g>
 <g>
 <rect x="528" y="46" width="160" height="50" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>

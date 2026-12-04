@@ -8,23 +8,13 @@ i build **agents** that act, **rl** that plays games, and **games** people actua
 day job: cto at [geniusgrowthai](https://geniusgrowth.ai), running the infra and ai agents behind an education platform.
 rule of thumb: keep it simple, measure it, ship it.
 
-### `$ cat ~/.agents/AGENTS.md`
-
-<a href="https://matthew-eucaristo.github.io/Matthew-Eucaristo/agents-core-intro.mp4"><img alt="agents-core intro video, 97 seconds: seven engineering principles that every ai coding agent reads from one file, with the benchmark behind them" src="assets/agents-core-intro.jpg" width="100%"></a>
-
-[**agents-core**](https://github.com/Matthew-Eucaristo/agents-core): seven engineering principles that every ai coding agent reads from one file, `~/.agents/AGENTS.md`. claude code, codex, gemini cli, opencode and more link to it; your own preferences and project rules sit on top. measured on 19 trap tasks: after a repeated mistake, agents added a real check in 9 of 9 runs with the seven, 3 of 9 with nothing. [▶ watch the 97 s intro](https://matthew-eucaristo.github.io/Matthew-Eucaristo/agents-core-intro.mp4)
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/install.sh | sh
-```
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/spotlight-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/spotlight-light.svg">
-  <img alt="project spotlight, one at a time: fotoin, a camera app that coaches you to match a reference pose; tunewell, a free instrument tuner in the browser; s1, a voice-first macos agent; quoridor-zero, an alphazero-style quoridor ai you can play in the browser; mouse maze mayhem, an rl mouse escaping cats in the browser; mob-run, a 3d crowd-runner; decruft, one storage screen for developer machines that brings all my cleaners with it; lately, a timeline of what just happened on a mac; spoor.nvim, call bow-ties and traces in neovim" src="assets/spotlight-dark.svg" width="100%">
+  <img alt="project spotlight, one at a time: agents-core, seven engineering principles every ai coding agent reads from one file; wings of steel, odm-gear titan action in the browser; quoridor-zero, an alphazero-style quoridor ai you can play in the browser; s1, a voice-first macos agent; fotoin, a camera app that coaches you to match a reference pose; tunewell, a free instrument tuner in the browser; mouse maze mayhem, an rl mouse escaping cats in the browser; mob-run, a 3d crowd-runner; lately, a timeline of what just happened on a mac" src="assets/spotlight-dark.svg" width="100%">
 </picture>
 
-[**fotoin**](https://matthew-eucaristo.github.io/fotoin/) · [**tunewell**](https://matthew-eucaristo.github.io/tunewell/) · [**s1**](https://github.com/Matthew-Eucaristo/s1) · [**quoridor-zero**](https://matthew-eucaristo.github.io/quoridor-zero/) · [**mouse maze mayhem**](https://mouse-maze-mayhem-skripsi.web.app) · [**mob-run**](https://mob-run.pages.dev) · [**wings of steel**](https://matthew-eucaristo.github.io/wings-of-steel/) · [**flip10**](https://flip10.pages.dev) · [**solitaire-rl**](https://github.com/Matthew-Eucaristo/solitaire-rl) · [**crypto-cycle-signals**](https://github.com/Matthew-Eucaristo/crypto-cycle-signals)
+[**agents-core**](https://github.com/Matthew-Eucaristo/agents-core) · [**wings of steel**](https://matthew-eucaristo.github.io/wings-of-steel/) · [**quoridor-zero**](https://matthew-eucaristo.github.io/quoridor-zero/) · [**s1**](https://github.com/Matthew-Eucaristo/s1) · [**fotoin**](https://matthew-eucaristo.github.io/fotoin/) · [**tunewell**](https://matthew-eucaristo.github.io/tunewell/) · [**mouse maze mayhem**](https://mouse-maze-mayhem-skripsi.web.app) · [**mob-run**](https://mob-run.pages.dev) · [**lately**](https://github.com/Matthew-Eucaristo/lately)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/shipped-dark.svg">
@@ -32,22 +22,20 @@ curl -fsSL https://raw.githubusercontent.com/Matthew-Eucaristo/agents-core/main/
   <img alt="latest releases of my public repos, newest first, refreshed weekly from the github api" src="assets/shipped-dark.svg" width="100%">
 </picture>
 
-### `$ graph --public`
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/graph-light.svg">
-  <img alt="graph of public projects: fell, flutterkill, nodekill and rustkill ship through homebrew-tap and feed decruft, one tui over all of them; lately sits beside them as a go tool for macos; s1 has its landing page and cask; spoor.nvim and jupynvim are neovim plugins; the games form their own cluster; fotoin and plain gallery are on-device phone apps and tunewell an on-device tuner in the browser; twenty-eight graph theory, combinatorics and lean 4 proof repos form the math cluster" src="assets/graph-dark.svg" width="100%">
+  <img alt="graph of public projects: agents-core and s1 are ai agents; quoridor-zero, rl-2048 and solitaire-rl are rl, beside the games wings of steel, mob-run and flip10; fotoin, plain gallery and tunewell run on the device; s1, decruft and lately are for macos; twenty-eight math proof repos are one dot" src="assets/graph-dark.svg" width="100%">
 </picture>
 
 <sub>drawn by <a href="graph/build.py"><code>graph/build.py</code></a> on every change and once a week. it only draws repos the github api reports as public. <a href="https://matthew-eucaristo.github.io/Matthew-Eucaristo/">interactive version →</a></sub>
 
 ### `$ ls ~/math-proofs`
 
-analytical proofs, exact verifiers and lean 4 formalizations for open problems in graph theory and combinatorics from recent arxiv papers.
+28 open problems from recent arxiv papers in graph theory and combinatorics, each settled with a latex proof and an independent verifier or a lean 4 formalization. one is fully kernel-checked: [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) formalizes in lean 4, with `0 sorry`, that every lattice bruhat interval is the face lattice of a convex polytope.
 
 <details>
-<summary>28 published results (latex proof + independent verifier or lean 4 formalization)</summary>
+<summary>all 28 results</summary>
 <br>
 
 | repo | problem settled | source |
@@ -83,33 +71,6 @@ analytical proofs, exact verifiers and lean 4 formalizations for open problems i
 
 </details>
 
-### `$ ls ~/dev-tools`
-
-<img alt="a short tour on demo data: fell lists git worktrees left by ai coding agents, flutterkill lists flutter build artifacts and caches, nodekill lists node_modules, caches and old node versions, rustkill lists rust target folders, cargo caches and rustup toolchains, each with a safety label and in dry-run mode; decruft shows the whole disk by developer category with the official command for each xcode item; then lately replays sample events as a classified timeline and opens one event card" src="assets/tour.gif" width="100%">
-
-terminal tools for a developer's mac, recorded on demo data ([tape](demo/tour.tape)). **decruft** is the one to install: one scan of the whole machine, and it brings the family cleaners (fell, nodekill, rustkill, flutterkill) along, handing each removal to the tool that owns it. evidence first, trash by default.
-
-```sh
-brew install matthew-eucaristo/tap/{decruft,lately}   # decruft pulls in fell, nodekill, rustkill and flutterkill
-```
-
-<details>
-<summary>what each tool does: decruft and its family, then the rest</summary>
-<br>
-
-| tool | what it does | install |
-| :-- | :-- | :-- |
-| [**decruft**](https://github.com/Matthew-Eucaristo/decruft) | **all in one.** a better "storage" screen for programmers: one scan of xcode, go, homebrew, docker, android and js caches plus everything its family cleaners below find, reclaimed through each tool's own command. [demo →](https://github.com/Matthew-Eucaristo/decruft#readme) | homebrew |
-| ↳ [**fell**](https://github.com/Matthew-Eucaristo/fell) | finds git worktrees left behind by ai coding agents, shows the evidence, and cleans up without breaking the agent's own lifecycle. | with decruft |
-| ↳ [**nodekill**](https://github.com/Matthew-Eucaristo/nodekill) | the node.js footprint: `node_modules`, `.next` and framework caches, npm/pnpm/yarn/bun caches, npx, globals, old node versions. | with decruft |
-| ↳ [**rustkill**](https://github.com/Matthew-Eucaristo/rustkill) | the rust footprint: `target` folders found by cargo's own tag, cargo registry and git caches, sccache, `cargo install` tools, rustup toolchains and `rust-docs`. [demo →](https://matthew-eucaristo.github.io/rustkill/) | with decruft |
-| ↳ [**flutterkill**](https://github.com/Matthew-Eucaristo/flutterkill) | npkill for flutter: `build/`, `.dart_tool`, pods and gradle leftovers plus pub, gradle, fvm and xcode caches. | with decruft |
-| [**lately**](https://github.com/Matthew-Eucaristo/lately) | what just happened on my mac? a classified timeline from the unified log, crash reports and persistence items, with a card per event. no root, no daemon. [demo →](https://github.com/Matthew-Eucaristo/lately#readme) | homebrew |
-| [**spoor.nvim**](https://github.com/Matthew-Eucaristo/spoor.nvim) | follow the trail through a codebase in neovim: a call bow-tie on `K`, trace mode with notes, and what your agent changed. lsp first, tree-sitter where there is none. no ai, no index. [demo →](https://github.com/Matthew-Eucaristo/spoor.nvim#readme) | lazy.nvim |
-| [**jupynvim**](https://github.com/sheng-tse/jupynvim) | jupyter notebooks in neovim. i send fixes upstream: [html tables for pandas styler](https://github.com/sheng-tse/jupynvim/pull/45), [docs](https://github.com/sheng-tse/jupynvim/pull/46). | upstream prs |
-
-</details>
-
 <details>
 <summary><code>$ ls -l ~/projects</code> — every project, with its stack</summary>
 <br>
@@ -117,19 +78,22 @@ brew install matthew-eucaristo/tap/{decruft,lately}   # decruft pulls in fell, n
 | project | what it is | built with |
 | :-- | :-- | :-- |
 | [**agents-core**](https://github.com/Matthew-Eucaristo/agents-core) | seven engineering principles every ai coding agent reads from one file, with your own layer on top. one installer links claude code, codex, gemini cli, opencode and more; measured with a benchmark of trap tasks. [intro video →](https://matthew-eucaristo.github.io/Matthew-Eucaristo/agents-core-intro.mp4) | markdown · posix sh · python |
-| [**fotoin**](https://github.com/Matthew-Eucaristo/fotoin) | photograph someone exactly like a reference pose (pinterest, ig, or an example shot): a ghost overlay and pose skeleton over the live camera, a match meter, one hint at a time, auto-capture. bodies, faces and groups; on-device, free, no ads. [site →](https://matthew-eucaristo.github.io/fotoin/) | expo · react native · visioncamera · mediapipe · apple vision |
-| [**plain gallery**](https://github.com/Matthew-Eucaristo/plain-gallery) | a photo gallery for android that just works: no ads, no backup nagging, no internet permission. faces and text in photos are recognised on the phone, so search finds people and receipts. [apk →](https://github.com/Matthew-Eucaristo/plain-gallery/releases) | kotlin · jetpack compose · litert |
-| [**tunewell**](https://github.com/Matthew-Eucaristo/tunewell) | a free instrument tuner in the browser: guitar and its alternate tunings, bass, violin, viola, cello, folk strings and piano. it fits each note's stretched overtones to read the true fundamental; on its synthetic benchmark the popular open-source js detectors read guitar, bass and piano 5–12 cents sharp and it reads within 0.1. no ads, no install, audio stays on the device. [tune →](https://matthew-eucaristo.github.io/tunewell/) | javascript · web audio · mpm + partial fit |
-| [**s1**](https://github.com/Matthew-Eucaristo/s1) | voice-first macos agent. a fast local *system 1* acts; an llm *system 2* is asked only when unsure. every step gated and logged. [site →](https://s1-mac.pages.dev) `brew install --cask matthew-eucaristo/tap/s1` | swift 6 · ax api · screencapturekit |
-| [**quoridor-zero**](https://github.com/Matthew-Eucaristo/quoridor-zero) | alphazero-style quoridor, trained from scratch in 90 minutes on one laptop: c engine and exact solver, batched mcts, mlx network. graded against perfect play on solved boards and benchmarked on 9×9 against greedy and alpha-beta bots. the network and search run in your browser via webassembly. [play →](https://matthew-eucaristo.github.io/quoridor-zero/) | c · webassembly · mlx · mcts |
-| [**mouse maze mayhem**](https://mouse-maze-mayhem-skripsi.web.app) | my thesis, playable. four cats vs. one rl mouse in 3d mazes — a solver-distilled policy running in your browser via onnx. | pytorch · onnx · react three fiber |
-| [**solitaire-rl**](https://github.com/Matthew-Eucaristo/solitaire-rl) | masked dqn and maskableppo learning klondike, judged on a fixed 1000-deal benchmark. honest result: the heuristic still wins. | python · sb3 · gymnasium |
-| [**rl-2048**](https://github.com/Matthew-Eucaristo/rl-2048) | a 2048 agent that learns by self-play on one laptop in 20 minutes: an n-tuple network, no gpu, no human games. with a 3-move lookahead it reaches 16384 in 68% of games. | go · td learning |
-| [**mob-run**](https://github.com/Matthew-Eucaristo/mob-run) | the game from those fake mobile ads, for real: a 3d crowd-runner where you pick multiplier gates and outgun mobs, walls and bosses across 5 zones. [play →](https://mob-run.pages.dev) | three.js |
 | [**wings of steel**](https://github.com/Matthew-Eucaristo/wings-of-steel) | odm-gear titan action: swing on dual cables, lead a three-person ai squadron and garrison cannons, and cover the engineers sealing the south gate against five titan types that telegraph every swipe, slam and thrown boulder. hitstop that freezes the simulation, never the frame. first person, gamepad, procedural audio. [play →](https://matthew-eucaristo.github.io/wings-of-steel/) | three.js · vite · web audio |
-| [**crypto-cycle-signals**](https://github.com/Matthew-Eucaristo/crypto-cycle-signals) | futures indicator anchored to btc's 4-year cycle; every parameter earned by backtest on 68 perps × 6 years. | pine script v6 |
-| [**blockies**](https://github.com/Matthew-Eucaristo/blockies) | organic living blocks: a whiteboard where every drawing is alive, with few enough pieces that humans and ai agents both draw valid boards. v0.1 engine; the web runtime is next. | rust · wasm |
+| [**quoridor-zero**](https://github.com/Matthew-Eucaristo/quoridor-zero) | alphazero-style quoridor, trained from scratch in 90 minutes on one laptop: c engine and exact solver, batched mcts, mlx network. graded against perfect play on solved boards and benchmarked on 9×9 against greedy and alpha-beta bots. the network and search run in your browser via webassembly. [play →](https://matthew-eucaristo.github.io/quoridor-zero/) | c · webassembly · mlx · mcts |
+| [**s1**](https://github.com/Matthew-Eucaristo/s1) | voice-first macos agent. a fast local *system 1* acts; an llm *system 2* is asked only when unsure. every step gated and logged. [site →](https://s1-mac.pages.dev) `brew install --cask matthew-eucaristo/tap/s1` | swift 6 · ax api · screencapturekit |
+| [**fotoin**](https://github.com/Matthew-Eucaristo/fotoin) | photograph someone exactly like a reference pose (pinterest, ig, or an example shot): a ghost overlay and pose skeleton over the live camera, a match meter, one hint at a time, auto-capture. bodies, faces and groups; on-device, free, no ads. [site →](https://matthew-eucaristo.github.io/fotoin/) | expo · react native · visioncamera · mediapipe · apple vision |
+| [**tunewell**](https://github.com/Matthew-Eucaristo/tunewell) | a free instrument tuner in the browser: guitar and its alternate tunings, bass, violin, viola, cello, folk strings and piano. it fits each note's stretched overtones to read the true fundamental; on its synthetic benchmark the popular open-source js detectors read guitar, bass and piano 5–12 cents sharp and it reads within 0.1. no ads, no install, audio stays on the device. [tune →](https://matthew-eucaristo.github.io/tunewell/) | javascript · web audio · mpm + partial fit |
+| [**mouse maze mayhem**](https://mouse-maze-mayhem-skripsi.web.app) | my thesis, playable. four cats vs. one rl mouse in 3d mazes — a solver-distilled policy running in your browser via onnx. | pytorch · onnx · react three fiber |
+| [**mob-run**](https://github.com/Matthew-Eucaristo/mob-run) | the game from those fake mobile ads, for real: a 3d crowd-runner where you pick multiplier gates and outgun mobs, walls and bosses across 5 zones. [play →](https://mob-run.pages.dev) | three.js |
+| [**rl-2048**](https://github.com/Matthew-Eucaristo/rl-2048) | a 2048 agent that learns by self-play on one laptop in 20 minutes: an n-tuple network, no gpu, no human games. with a 3-move lookahead it reaches 16384 in 68% of games. | go · td learning |
+| [**solitaire-rl**](https://github.com/Matthew-Eucaristo/solitaire-rl) | masked dqn and maskableppo learning klondike, judged on a fixed 1000-deal benchmark. honest result: the heuristic still wins. | python · sb3 · gymnasium |
 | [**flip10**](https://github.com/Matthew-Eucaristo/Flip10) | shut the box, polished: hand-drawn svg tiles, procedural audio, fully offline. [play →](https://flip10.pages.dev) | next.js · typescript |
+| [**plain gallery**](https://github.com/Matthew-Eucaristo/plain-gallery) | a photo gallery for android that just works: no ads, no backup nagging, no internet permission. faces and text in photos are recognised on the phone, so search finds people and receipts. [apk →](https://github.com/Matthew-Eucaristo/plain-gallery/releases) | kotlin · jetpack compose · litert |
+| [**decruft**](https://github.com/Matthew-Eucaristo/decruft) | a better "storage" screen for programmers: one scan of xcode, go, homebrew, docker, android and js caches, reclaimed through each tool's own command. brings its family cleaners along: [fell](https://github.com/Matthew-Eucaristo/fell), [nodekill](https://github.com/Matthew-Eucaristo/nodekill), [rustkill](https://github.com/Matthew-Eucaristo/rustkill), [flutterkill](https://github.com/Matthew-Eucaristo/flutterkill). `brew install matthew-eucaristo/tap/decruft` | go · bubble tea |
+| [**lately**](https://github.com/Matthew-Eucaristo/lately) | what just happened on my mac? a classified timeline from the unified log, crash reports and persistence items, with a card per event. no root, no daemon. `brew install matthew-eucaristo/tap/lately` | go · bubble tea |
+| [**spoor.nvim**](https://github.com/Matthew-Eucaristo/spoor.nvim) | follow the trail through a codebase in neovim: a call bow-tie on `K`, trace mode with notes, and what your agent changed. lsp first, tree-sitter where there is none. | lua · neovim |
+| [**blockies**](https://github.com/Matthew-Eucaristo/blockies) | organic living blocks: a whiteboard where every drawing is alive, with few enough pieces that humans and ai agents both draw valid boards. v0.1 engine; the web runtime is next. | rust · wasm |
+| [**crypto-cycle-signals**](https://github.com/Matthew-Eucaristo/crypto-cycle-signals) | futures indicator anchored to btc's 4-year cycle; every parameter earned by backtest on 68 perps × 6 years. | pine script v6 |
 
 </details>
 
