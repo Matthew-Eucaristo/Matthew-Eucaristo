@@ -25,21 +25,26 @@ rule of thumb: keep it simple, measure it, ship it.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/graph-light.svg">
-  <img alt="graph of public projects: agents-core and s1 are ai agents; quoridor-zero, rl-2048 and solitaire-rl are rl, beside the games wings of steel, mob-run and flip10; fotoin, plain gallery and tunewell run on the device; s1, decruft and lately are for macos; twenty-eight math proof repos are one dot" src="assets/graph-dark.svg" width="100%">
+  <img alt="graph of public projects: agents-core and s1 are ai agents; quoridor-zero, rl-2048 and solitaire-rl are rl, beside the games wings of steel, mob-run and flip10; fotoin, plain gallery and tunewell run on the device; s1, decruft and lately are for macos; thirty-three math proof repos are one dot" src="assets/graph-dark.svg" width="100%">
 </picture>
 
 <sub>drawn by <a href="graph/build.py"><code>graph/build.py</code></a> on every change and once a week. it only draws repos the github api reports as public. <a href="https://matthew-eucaristo.github.io/Matthew-Eucaristo/">interactive version →</a></sub>
 
 ### `$ ls ~/math-proofs`
 
-28 open problems from recent arxiv papers in graph theory and combinatorics, each settled with a latex proof and an independent verifier or a lean 4 formalization. one is fully kernel-checked: [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) formalizes in lean 4, with `0 sorry`, that every lattice bruhat interval is the face lattice of a convex polytope.
+33 open problems from recent arxiv papers in graph theory and combinatorics, each settled with a latex proof and an independent verifier or a lean 4 formalization. one is fully kernel-checked: [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) formalizes in lean 4, with `0 sorry`, that every lattice bruhat interval is the face lattice of a convex polytope.
 
 <details>
-<summary>all 28 results</summary>
+<summary>all 33 results</summary>
 <br>
 
 | repo | problem settled | source |
 | :-- | :-- | :-- |
+| [**permutohedron-nmp-failure-thresholds**](https://github.com/Matthew-Eucaristo/permutohedron-nmp-failure-thresholds) | analytic normalized matching property failure thresholds `N_0(j) = ⌈j ln(4j) / (j ln(1+1/j) − ln 2)⌉` for every fixed `j ≥ 2` on the permutohedron face lattice, plus exact thresholds for `j = 2` (`n ≥ 12`), `j = 3` (`n ≥ 20`), and `j = 4` (`n ≥ 28`) (open question 2) | [arxiv:2611.34537](https://arxiv.org/abs/2611.34537) |
+| [**biconnected-rooted-connected-subgraphs**](https://github.com/Matthew-Eucaristo/biconnected-rooted-connected-subgraphs) | full analytic proof of `N(B)_S ≥ 1 + μ_ℓ(k − ℓ)` for rooted connected induced subgraphs in every `2`-connected graph `B` via the all-separating set lemma and ear-decomposition induction (conjecture 8.1) | [arxiv:2612.00029](https://arxiv.org/abs/2612.00029) |
+| [**bifix-free-shift-invariant-cycles**](https://github.com/Matthew-Eucaristo/bifix-free-shift-invariant-cycles) | analytic proof that every bifix-free binary string `a` of length `m` yields a shift-invariant map `f_a = id + *a` over `F_2` with the same cycle structure as `χ^{(m)}` whenever `m ∤ n` (bifix-free conjecture) | [arxiv:2611.41513](https://arxiv.org/abs/2611.41513) |
+| [**dow-pattern-recurrence-index-two**](https://github.com/Matthew-Eucaristo/dow-pattern-recurrence-index-two) | exact cubic formula `a_{n,2} = (7/3)n^3 − 6n^2 − (7/3)n + 10` for double occurrence words of pattern-recurrence index `2` via inclusion-exclusion `N_1(n) − N_2(n)` (conjecture 1) | [arxiv:2612.00880](https://arxiv.org/abs/2612.00880) |
+| [**line-graph-randic-two-ninths-bound**](https://github.com/Matthew-Eucaristo/line-graph-randic-two-ninths-bound) | simple connected bipartite counterexample family `F(k, s, 3k)` disproving `R(L(F)) > |E(F)|/4` (`k ≥ 585`) and cascade family `F_{L,M}` improving the claw-free randić infimum upper bound to `2/9 < √3 − 3/2` (problem 1) | [arxiv:2612.04870](https://arxiv.org/abs/2612.04870) |
 | [**inherent-two-rooted-leaf-deletion-disproof**](https://github.com/Matthew-Eucaristo/inherent-two-rooted-leaf-deletion-disproof) | infinite windmill counterexample family `W_4(K_{m+1})` disproving the leaf-root edge deletion conjecture for `(P_{2m+2}, v_0, v_{m+1})` (`m ≥ 2`, smallest `9`-vertex friendship graph `F_4`, section 5 conjecture 2) | [arxiv:2611.06636](https://arxiv.org/abs/2611.06636) |
 | [**constant-sum-gap-partitions-union**](https://github.com/Matthew-Eucaristo/constant-sum-gap-partitions-union) | exact bivariate generating function for constant-sum gap partitions, exact union over all `C`, and relaxed-center generating function for odd `C` | [arxiv:2611.06417](https://arxiv.org/abs/2611.06417) |
 | [**almost-symmetric-symmetrization-image**](https://github.com/Matthew-Eucaristo/almost-symmetric-symmetrization-image) | non-surjectivity of the symmetrization map `Φ` (`1 ∉ Φ(S)` always), full classification when `2 ∈ Φ(S)` (`Φ(S) = ⟨2, F'+2⟩`), and exact fibers for `F' = 1, 3` and odd `F' ≥ 5` | [arxiv:2611.14268](https://arxiv.org/abs/2611.14268) |
