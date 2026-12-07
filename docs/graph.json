@@ -44,7 +44,7 @@
    "url": "https://github.com/Matthew-Eucaristo/agents-core",
    "desc": "Seven engineering principles for AI agents, in one file every agent tool reads",
    "x": 345.5,
-   "y": 86.0
+   "y": 85.7
   },
   {
    "id": "decruft",
@@ -73,12 +73,12 @@
   {
    "id": "math-proofs",
    "group": "math",
-   "label": "33 math proofs",
+   "label": "38 math proofs",
    "url": "https://github.com/Matthew-Eucaristo#-ls-math-proofs",
    "desc": "open problems from recent arxiv papers, settled with a latex proof and a verifier or a lean 4 formalization",
-   "count": 33,
+   "count": 38,
    "x": 282.0,
-   "y": 125.1
+   "y": 125.4
   },
   {
    "id": "mob-run",
