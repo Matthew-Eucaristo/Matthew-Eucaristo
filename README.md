@@ -32,14 +32,19 @@ rule of thumb: keep it simple, measure it, ship it.
 
 ### `$ ls ~/math-proofs`
 
-33 open problems from recent arxiv papers in graph theory and combinatorics, each settled with a latex proof and an independent verifier or a lean 4 formalization. one is fully kernel-checked: [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) formalizes in lean 4, with `0 sorry`, that every lattice bruhat interval is the face lattice of a convex polytope.
+38 open problems from recent arxiv papers in graph theory and combinatorics, each settled with a latex proof and an independent verifier or a lean 4 formalization. one is fully kernel-checked: [**bruhat-intervals-polytopal-lean4**](https://github.com/Matthew-Eucaristo/bruhat-intervals-polytopal-lean4) formalizes in lean 4, with `0 sorry`, that every lattice bruhat interval is the face lattice of a convex polytope.
 
 <details>
-<summary>all 33 results</summary>
+<summary>all 38 results</summary>
 <br>
 
 | repo | problem settled | source |
 | :-- | :-- | :-- |
+| [**kneser-graph-tameness-classification**](https://github.com/Matthew-Eucaristo/kneser-graph-tameness-classification) | complete classification of tame and strongly tame kneser graphs `K(n, k)` for `2k+1 ≤ n ≤ 3k−2` (`n = 2k+1` or `n = 2k+2` with `k ≢ 3 mod 4`) plus exact closed-form lin–lu–yau curvature of all odd graphs `O_{k+1}` (question `q:kneser`) | [arxiv:2612.06772](https://arxiv.org/abs/2612.06772) |
+| [**k4-six-goods-efx-menu-number**](https://github.com/Matthew-Eucaristo/k4-six-goods-efx-menu-number) | analytic proof via 6 explicit positive-borda profiles that no two picking words guarantee an efx allocation on `K_4` with `6` goods, establishing `μ_{K_4}(6) = 3` (problem 4) | [arxiv:2612.02800](https://arxiv.org/abs/2612.02800) |
+| [**weighted-spinal-tree-fiedler-extrema**](https://github.com/Matthew-Eucaristo/weighted-spinal-tree-fiedler-extrema) | negative resolution for weighted spinal trees via caterpillars `S(k, k, 1, 1)` with extrema distance `2` vs diameter `2k → ∞`, plus sharp threshold `w_* = (3 − √5)/2` on `S(2, 2, 1)` (question `q:weights`) | [arxiv:2612.02764](https://arxiv.org/abs/2612.02764) |
+| [**subtraction-game-minimum-set-disproof**](https://github.com/Matthew-Eucaristo/subtraction-game-minimum-set-disproof) | disproof of conjecture 1 and its three conditional corollaries via `W = 5N_0 + {0, 1}` and infinite family `W_k = (3k+2)N_0 + {0, …, k}`, plus exact essential-moves criterion `min S(W) = E(W) ⇔ P(E(W)) = W` | [arxiv:2612.03786](https://arxiv.org/abs/2612.03786) |
+| [**threshold-distance-two-level-inertia**](https://github.com/Matthew-Eucaristo/threshold-distance-two-level-inertia) | analytic proof of the exact `15` minimal signatures for two-level threshold graphs with `i_+(D) ≥ 2` via alexander duality (`11` maximal avoiding boxes, `6` up to reversal) and psd monotonicity of the `4×4` reduced pencil `T(0)` (conjecture 5.2) | [arxiv:2612.02794](https://arxiv.org/abs/2612.02794) |
 | [**permutohedron-nmp-failure-thresholds**](https://github.com/Matthew-Eucaristo/permutohedron-nmp-failure-thresholds) | analytic normalized matching property failure thresholds `N_0(j) = ⌈j ln(4j) / (j ln(1+1/j) − ln 2)⌉` for every fixed `j ≥ 2` on the permutohedron face lattice, plus exact thresholds for `j = 2` (`n ≥ 12`), `j = 3` (`n ≥ 20`), and `j = 4` (`n ≥ 28`) (open question 2) | [arxiv:2611.34537](https://arxiv.org/abs/2611.34537) |
 | [**biconnected-rooted-connected-subgraphs**](https://github.com/Matthew-Eucaristo/biconnected-rooted-connected-subgraphs) | full analytic proof of `N(B)_S ≥ 1 + μ_ℓ(k − ℓ)` for rooted connected induced subgraphs in every `2`-connected graph `B` via the all-separating set lemma and ear-decomposition induction (conjecture 8.1) | [arxiv:2612.00029](https://arxiv.org/abs/2612.00029) |
 | [**bifix-free-shift-invariant-cycles**](https://github.com/Matthew-Eucaristo/bifix-free-shift-invariant-cycles) | analytic proof that every bifix-free binary string `a` of length `m` yields a shift-invariant map `f_a = id + *a` over `F_2` with the same cycle structure as `χ^{(m)}` whenever `m ∤ n` (bifix-free conjecture) | [arxiv:2611.41513](https://arxiv.org/abs/2611.41513) |
